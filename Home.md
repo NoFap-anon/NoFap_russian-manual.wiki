@@ -1,3 +1,5 @@
+<a href="https://raw.githubusercontent.com/NoFap-anon/NoFap_russian-manual/master/pics/thread-preview-3.jpg" target="_blank"><img src="https://raw.githubusercontent.com/NoFap-anon/NoFap_russian-manual/master/pics/thread-preview-3.jpg" width="550" height="424"></a>
+
 Эта Вики посвящена тематике Нофапа. Ссылки, опыт, рекомендации.
 
 Вики условно разделена на две части: Шапка Полторахи и Новая шапка.
