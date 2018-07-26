@@ -1,0 +1,10 @@
+| "Главная страница":https://github.com/NoFap-anon/NoFap_russian-manual/wiki
+| Шапка Полторашки
+|_ "Шапка Полторахи // 1 страница":https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Шапка-Полторахи-(1-страница)
+|_ "Шапка Полторахи // 2 страница":https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Шапка-Полторахи-(2-страница)
+|_ "Шапка Полторахи // 3 страница":https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Шапка-Полторахи-(3-страница)
+|_ "Шапка Полторахи // 4 страница":https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Шапка-Полторахи-(4-страница)
+|_ "205 отзывов анона о нофапе":https://github.com/NoFap-anon/NoFap_russian-manual/wiki/205-отзывов-анона-о-нофапе
+|_ "Материалы о нофапе и мужском здоровье":https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Материалы-о-нофапе--и-мужском-здоровье
+|_ "Последствия онанизма":https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Последствия-онанизма.
+| Всевозможные ссылки
