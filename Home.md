@@ -33,7 +33,7 @@
 * [Онкологические болезни «сексуального стресса»](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Онкологические-болезни-«сексуального-стресса»)
 * [Паста о том, как получить ощутимый результат от нофапа](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Паста-о-том,-как-получить-ощутимый-результат-от-нофапа)
 * [Питание. Тестостерон и эстроген](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Питание.-Тестостерон-и-эстроген)
-* [Полезная литература для общего развития](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Полезная-литература-для-общего-развития.)
+* [Полезная литература для общего развития](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Полезная-литература-для-общего-развития)
 * [Реабсорбция семени и её влияние на мужчину](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Реабсорбция-семени-и-её-влияние-на-мужчину)
 * [Секрет успешного нофапа](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Секрет-успешного-нофапа)
 * [Советы для здоровья простаты](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Советы-для-здоровья-простаты)
