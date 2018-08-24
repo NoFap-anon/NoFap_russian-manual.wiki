@@ -2,8 +2,40 @@
 
 Эта Вики посвящена тематике Нофапа. Ссылки, опыт, рекомендации.
 
-Вики условно разделена на две части: Шапка Полторахи и Новая шапка.
-
 [Шапка Полторахи](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Шапка-Полторахи-(1-страница)) - вся возможная информация, которую удалось выковырять из Архивача и которая так или иначе связана с аноном, который носил ник _нофап-1,5-года-бог_, _нофап-1,5-года-кун_ и которого для простоты другие аноны называли Полторашкой.
 
 Прежде чем задавать вопросы в треде - прочитайте хотя бы [F.A.Q.](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/F.A.Q.)
+
+Навигация по вики:
+
+**1. Шапка Полторашки**
+
+* [Шапка Полторахи // 1 страница](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Шапка-Полторахи-(1-страница))
+* [Шапка Полторахи // 2 страница](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Шапка-Полторахи-(2-страница))
+* [Шапка Полторахи // 3 страница](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Шапка-Полторахи-(3-страница))
+* [Шапка Полторахи // 4 страница](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Шапка-Полторахи-(4-страница))
+
+**2. Важные статьи (сначала идут самые важные)**
+
+* [F.A.Q.](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/F.A.Q.)
+* [Упражнения Кегеля](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Упражнения-Кегеля)
+* [Последствия онанизма](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Последствия-онанизма.)
+* [Материалы о нофапе и мужском здоровье](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Материалы-о-нофапе--и-мужском-здоровье)
+* [205 отзывов анона о нофапе](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/205-отзывов-анона-о-нофапе)
+
+**3. Все прочие статьи (в алфавитном порядке)**
+
+* [Архив нофап тредов (первые 117 тредов)](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Архив-нофап-тредов-(первые-117-тредов))
+* [Женский нофап](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Женский-нофап)
+* [Индуизм о фапе](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Индуизм-о-фапе)
+* [Информация для начинающих](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Информация-для-начинающих)
+* [Метод из фильма «Револьвер»](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Метод-из-фильма-«Револьвер»)
+* [Онкологические болезни «сексуального стресса»](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Онкологические-болезни-«сексуального-стресса»)
+* [Паста о том, как получить ощутимый результат от нофапа](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Паста-о-том,-как-получить-ощутимый-результат-от-нофапа)
+* [Питание. Тестостерон и эстроген](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Питание.-Тестостерон-и-эстроген)
+* [Полезная литература для общего развития](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Полезная-литература-для-общего-развития.)
+* [Реабсорбция семени и её влияние на мужчину](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Реабсорбция-семени-и-её-влияние-на-мужчину)
+* [Секрет успешного нофапа](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Секрет-успешного-нофапа)
+* [Советы для здоровья простаты](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Советы-для-здоровья-простаты)
+* [Фап и рак простаты](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Фап-и-рак-простаты)
+* [Фея про размер МПХ и важность нофапа](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Фея-про-размер-МПХ-и-важность-нофапа)
