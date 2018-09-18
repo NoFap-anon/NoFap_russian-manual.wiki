@@ -22,6 +22,7 @@
 * [Упражнения Кегеля](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Упражнения-Кегеля)
 * [Последствия онанизма](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Последствия-онанизма.)
 * [Материалы о нофапе и мужском здоровье](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Материалы-о-нофапе--и-мужском-здоровье)
+* [Новые отзывы о нофапе (начиная с сентября 2018 года)](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Новые-отзывы-о-нофапе-(начиная-с-сентября-2018-года))
 * [205 отзывов анона о нофапе](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/205-отзывов-анона-о-нофапе)
 
 **3. Все прочие статьи (в алфавитном порядке)**
