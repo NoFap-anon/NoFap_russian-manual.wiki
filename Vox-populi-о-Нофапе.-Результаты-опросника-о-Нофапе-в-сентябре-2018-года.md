@@ -1,20 +1,60 @@
 Нофап-опросник был создан 14 сентября и за 18 дней было собрано 57 ответов. Здесь я постараюсь суммировать все ответы и сделать некоторые выводы о нашем маленьком нофап-сообществе и о том, как нофап повлиял на жизнь условного «среднего» нфоапера.
 
+<p align="center">
+<a href="https://raw.githubusercontent.com/NoFap-anon/NoFap_russian-manual/master/pics/nofap-oprosnik-sentyabr-2018-1.jpg" target="_blank"><img src="https://raw.githubusercontent.com/NoFap-anon/NoFap_russian-manual/master/pics/nofap-oprosnik-sentyabr-2018-1.jpg" width="791" height="416"></a>
+</p>
+
 1. **Пол**. Все 57 ответивших были мужчинами. Правда был один ответ, где человек указал женский пол и среди положительных эффектов от нофапа указал «улучшилась эрекция», но мои взгляды на физиологию слишком консервативны и недостаточно прогрессивны, чтобы принимать такой ответ. Так что да, господа, у нас по прежнему сосисочная вечеринка без единой девушки.
+
+<p align="center">
+<a href="https://raw.githubusercontent.com/NoFap-anon/NoFap_russian-manual/master/pics/nofap-oprosnik-sentyabr-2018-2.jpg" target="_blank"><img src="https://raw.githubusercontent.com/NoFap-anon/NoFap_russian-manual/master/pics/nofap-oprosnik-sentyabr-2018-2.jpg" width="791" height="416"></a>
+</p>
 
 2. **Возраст**. 75 % нофаперов это люди от 18 до 24 лет. То есть львиная доля нофап сообщества это студенты. Оставшиеся 25% это все кто старше 24 лет, из них 7% от общего числа составляют люди от 30 и старше. То есть «олды» у нас тоже есть.
 
+<p align="center">
+<a href="https://raw.githubusercontent.com/NoFap-anon/NoFap_russian-manual/master/pics/nofap-oprosnik-sentyabr-2018-3.jpg" target="_blank"><img src="https://raw.githubusercontent.com/NoFap-anon/NoFap_russian-manual/master/pics/nofap-oprosnik-sentyabr-2018-3.jpg" width="791" height="416"></a>
+</p>
+
+<p align="center">
+<a href="https://raw.githubusercontent.com/NoFap-anon/NoFap_russian-manual/master/pics/nofap-oprosnik-sentyabr-2018-10.jpg" target="_blank"><img src="https://raw.githubusercontent.com/NoFap-anon/NoFap_russian-manual/master/pics/nofap-oprosnik-sentyabr-2018-10.jpg" width="791" height="416"></a>
+</p>
+
 3. **Откуда впервые узнали про нофап** — 60% ответили что с треда на дваче. Что и не удивительно, т. к. опрос по большей части проходил в треде. На антио люди не отнеслись с большим энтузиазмом к этому опросу (7%), но в целом людей там конечно больше. 10% узнали про нофап через видео на ютубе, 7% с реддита или иного англоязычного сайта. Среди непредусмотренных анкетой ответов (которые люди вводили сами через опцию «Другое»): «Сам договоры, йопта (???)», ссылка на пост с пикабу, «Из видосов Варга Викернеса», «От друга» и «Сам догадался». Как видите, в нофап люди приходят самыми разными путями.
+
+<p align="center">
+<a href="https://raw.githubusercontent.com/NoFap-anon/NoFap_russian-manual/master/pics/nofap-oprosnik-sentyabr-2018-4.jpg" target="_blank"><img src="https://raw.githubusercontent.com/NoFap-anon/NoFap_russian-manual/master/pics/nofap-oprosnik-sentyabr-2018-4.jpg" width="791" height="416"></a>
+</p>
 
 4. **Сколько времени вы знаете о существовании такого явления как нофап**. 24% до полугода, 26 % от полугода до года, 21% от года до двух лет, 28% от 2 лет и более. То есть в нофапе примерно равное количество и опытных нофаперов и новичков. Движение появилось не вчера, но оно до сих пор не в стадии упадка или стагнации (т. к. есть новички).
 
+<p align="center">
+<a href="https://raw.githubusercontent.com/NoFap-anon/NoFap_russian-manual/master/pics/nofap-oprosnik-sentyabr-2018-5.jpg" target="_blank"><img src="https://raw.githubusercontent.com/NoFap-anon/NoFap_russian-manual/master/pics/nofap-oprosnik-sentyabr-2018-5.jpg" width="791" height="416"></a>
+</p>
+
 5. **Максимальная длительность одного беспрерывного нофапа**. 30% - от 2 недель до месяца, 28% от месяца до трех, 15% от 1 до 2 недель, 12% от 3 до 6 месяцев, все прочие ответы были менее 10%. Свыше 50% доходили максимум до трех месяцев. Вероятно это оптимальный срок нофапа для большинства. Безопасного нофапа поначалу так точно.
+
+<p align="center">
+<a href="https://raw.githubusercontent.com/NoFap-anon/NoFap_russian-manual/master/pics/nofap-oprosnik-sentyabr-2018-6.jpg" target="_blank"><img src="https://raw.githubusercontent.com/NoFap-anon/NoFap_russian-manual/master/pics/nofap-oprosnik-sentyabr-2018-6.jpg" width="791" height="416"></a>
+</p>
 
 6. **Положительные эффекты от нофапа** — здесь отметились 55 человек. Самая вкусная часть, для которой и задумывался опрос. Если расположить эффекты по популярности: психологические моменты — стало легче общаться с людьми, в том числе с противоположным полом (65,5 %), пропала хроническая усталость (47%), уменьшилась потребность в пище (47%), улучшилась эрекция (44%), увеличилась выносливость при физ. нагрузках (36%), улучшилось состояние кожи (33%). Все прочие пункты набрали менее 10 голосов и 18% соответственно. Указанные эффекты можно вычленить как ключевые.
 
+<p align="center">
+<a href="https://raw.githubusercontent.com/NoFap-anon/NoFap_russian-manual/master/pics/nofap-oprosnik-sentyabr-2018-7.jpg" target="_blank"><img src="https://raw.githubusercontent.com/NoFap-anon/NoFap_russian-manual/master/pics/nofap-oprosnik-sentyabr-2018-7.jpg" width="791" height="416"></a>
+</p>
+
 7. **Негативные эффекты** — отметились 8 человек. 50% или 4 человека проголосовали за то что у них увеличилась потребность в пище, 37% или 3 человека указали о том что у них ухудшилось состояние кожи и 25% или 2 человека указали о том, что им стало сложнее контролировать продолжительность полового акта (стали скорострелами).
 
+<p align="center">
+<a href="https://raw.githubusercontent.com/NoFap-anon/NoFap_russian-manual/master/pics/nofap-oprosnik-sentyabr-2018-8.jpg" target="_blank"><img src="https://raw.githubusercontent.com/NoFap-anon/NoFap_russian-manual/master/pics/nofap-oprosnik-sentyabr-2018-8.jpg" width="791" height="416"></a>
+</p>
+
 8. **Рассказывал ли нофапер о нофапе своим друзьям-родным и т. д**. Тут примерно поровну: 47,5% рассказывали, 49% нет, 3,5% рассказывали, но только своей половинке.
+
+<p align="center">
+<a href="https://raw.githubusercontent.com/NoFap-anon/NoFap_russian-manual/master/pics/nofap-oprosnik-sentyabr-2018-9.jpg" target="_blank"><img src="https://raw.githubusercontent.com/NoFap-anon/NoFap_russian-manual/master/pics/nofap-oprosnik-sentyabr-2018-9.jpg" width="791" height="416"></a>
+</p>
 
 9. **Сколько времени вы тратили раньше на один условный «сеанс онанизма»**. По популярности: 35% - до 15 минут, 26% от 15 до 30 минут, 24% от 30 минут до часа. Все прочие ответы набрали менее 10%.
 
