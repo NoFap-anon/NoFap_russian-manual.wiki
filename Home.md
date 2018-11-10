@@ -17,6 +17,7 @@
 
 **2. Важные статьи (сначала идут самые важные)**
 
+* [Альтернативная шапка](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Альтернативная-шапка)
 * [F.A.Q.](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/F.A.Q.)
 * [Информация для начинающих](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Информация-для-начинающих)
 * [Упражнения Кегеля](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Упражнения-Кегеля)
