@@ -125,7 +125,7 @@
 <a href="https://raw.githubusercontent.com/NoFap-anon/NoFap_russian-manual/master/pics/nofap-oprosnik-noyabr-2018-12.jpg" target="_blank"><img src="https://raw.githubusercontent.com/NoFap-anon/NoFap_russian-manual/master/pics/nofap-oprosnik-noyabr-2018-12.jpg" width="791" height="100%"></a>
 </p>
 
-12. Что вы делаете для борьбы с мастурбацией на долгой перспективе. Здесь тоже лучше использовать список:
+**12. Что вы делаете для борьбы с мастурбацией на долгой перспективе.** Здесь тоже лучше использовать список:
 
 1. **Придерживаюсь ЗОЖ'а - диеты, правильный сон, физ. нагрузки и т.д.** (55,3%, 47чел.);
 2. **Стараюсь вести жизнь трудоголика - побольше учебы или/и работы, чтобы не оставалось времени на эту привычку** (50,6%, 43 чел.);
