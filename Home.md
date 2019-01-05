@@ -41,11 +41,9 @@
 
 **3. Все прочие статьи (в алфавитном порядке)**
 
-* [Pink cross и рассказ о порноиндустрии от бывшей порноактрисы](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Pink-cross-и-рассказ-о-порноиндустрии-от-бывшей-порноактрисы)
 * [Архив нофап тредов (первые 117 тредов)](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Архив-нофап-тредов-(первые-117-тредов))
 * [Женский нофап](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Женский-нофап)
 * [Индуизм о фапе](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Индуизм-о-фапе)
-* [Метод из фильма «Револьвер»](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Метод-из-фильма-«Револьвер»)
 * [Нофап юмор](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Нофап-юмор)
 * [Онкологические болезни «сексуального стресса»](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Онкологические-болезни-«сексуального-стресса»)
 * [Паста о том, как получить ощутимый результат от нофапа](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Паста-о-том,-как-получить-ощутимый-результат-от-нофапа)
@@ -58,7 +56,13 @@
 * [Фея про размер МПХ и важность нофапа](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Фея-про-размер-МПХ-и-важность-нофапа)
 * [Является ли нофап сектой](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Является-ли-нофап-сектой)
 
-**4. Заметки, новости и прочие локально-актуальные по времени материалы**
+**4. Видео о Нофапе**
+
+* [Видео и видеоканалы про Нофап и смежные темы](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Видео-и-видеоканалы-про-Нофап-и-смежные-темы)
+* [Pink cross и рассказ о порноиндустрии от бывшей порноактрисы](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Pink-cross-и-рассказ-о-порноиндустрии-от-бывшей-порноактрисы)
+* [Метод из фильма «Револьвер»](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Метод-из-фильма-«Револьвер»)
+
+**5. Заметки, новости и прочие локально-актуальные по времени материалы**
 
 * [Реакция порно сайта xHamster на NoNutNovember. 09.11.2018](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Реакция-порно-сайта-xHamster-на-NoNutNovember.-09.11.2018)
 * [Большая ложь или клевета сайта «lenta.ru» о Нофап движении. 11.11.2018](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Большая-ложь-или-клевета-сайта-«lenta.ru»-о-Нофап-движении.-11.11.2018)
