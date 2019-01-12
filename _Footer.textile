@@ -2,19 +2,32 @@
 
 Сайты:
 
-"http://nofap.ru":http://nofap.ru - сайт, запиленный Аноном (не тем, который составил эту Вики) для анонов. Рейтинг, дневники, общение.
 "http://antio.ru":http://antio.ru - форум о Нофапе, существующий с 2006 года. Один из самых известных и старейших сайтов о Нофапе в русегменте.
+"http://nofap.ru":http://nofap.ru - сайт, запиленный Аноном (не тем, который составил эту Вики) для анонов. Рейтинг, дневники, общение.
 "https://2ch.hk/sex":https://2ch.hk/sex - тред о Нофапе располагается на дваче в разделе о сексе (так сложилось). Ссылка постоянно меняется поэтому чтобы найти текущий тред смотрите в шапку сексача и ищите там тег /nofap/ или забивайте его в поиск по тегам.
+"http://pornozavisimost.ru":http://pornozavisimost.ru - сайт о порнозависимости. Есть переводы с сайта www.yourbrainonporn.com и собственные статьи.
+"http://zhizn-bez-onanizma.ru":http://zhizn-bez-onanizma.ru - еще один сайт о Нофапе с собственным видением этой проблемы.
+"https://www.yourbrainonporn.com":https://www.yourbrainonporn.com - англоязычный сайт о порнозависимости. Очень большая подборка материалов об этом явлении, много научно-популярных статей.
 "https://www.nofap.com":https://www.nofap.com - англоязычный сайт о Нофапе.
 "https://www.reddit.com/r/NoFap/":https://www.reddit.com/r/NoFap/ - англоязычный сабредит о Нофапе.
 
+Группы в вк (по количеству подписчиков, от большего к меньшему):
+
+"https://vk.com/stopfap":https://vk.com/stopfap - группа сайта "Антио".
+"https://vk.com/club1642079":https://vk.com/club1642079 - православная группа о воздержании. Закрытая, так что неизвестно что там происходит.
+"https://vk.com/pzavisimost":https://vk.com/pzavisimost - группа сайта "Порнозависимость".
+"https://vk.com/public39003251":https://vk.com/public39003251 - какая-то группа с индуистским оттенком. Последний пост от 2014 года.
+"https://vk.com/public80549858":https://vk.com/public80549858 - группа с эзотерическим уклоном. Последний пост от 2015 года.
+"https://vk.com/public127723727":https://vk.com/public127723727 - мелко-группа про Нофап. Последний пост от 2017 года.
+"https://vk.com/nofap_hub":https://vk.com/nofap_hub - еще одна мелко-группа про Нофап.
+"https://vk.com/nofap8":https://vk.com/nofap8 - и еще одна мелко-группа про Нофап.
+
 Текстовые ссылки:
 
-"http://telegra.ph/FAQ-Nofap-treda-03-24":http://telegra.ph/FAQ-Nofap-treda-03-24 - Шапка Полторахи в Телеграме от 24 марта 2017 года (необходим VPN).
+"http://telegra.ph/FAQ-Nofap-treda-03-24":http://telegra.ph/FAQ-Nofap-treda-03-24 - шапка Полторахи в Телеграме от 24 марта 2017 года (необходим VPN).
 "http://telegra.ph/SHapka-nofap-treda-07-01":http://telegra.ph/SHapka-nofap-treda-07-01 - более новая Шапка Полторахи в Телеграме от 1 июля 2018 года.
-"250 отзывов анона о нофапе":https://www.penflip.com/2ch.adult.anon/nofap-pastes/blob/master/отзывы-анонов-о-нофапе.txt - длинная паста с 250 отзывами анонов о том как они держали Нофап.
+"www.e-reading.club/chapter.php/139175/15/Kelder_-_Oko_vozrozhdeniya.html":www.e-reading.club/chapter.php/139175/15/Kelder_-_Oko_vozrozhdeniya.html - упражнение для сублимации похоти (эзотерика + гимнастика)
 
 Видео-ссылки:
 
-"Популярно о порнозависимости":https://www.youtube.com/watch?v=wSF82AwSDiU - Большой порно-эксперимент, Гэри Вилсон на TEDxGlasgow.
-"Порнозависимость (Из цикла зависимости)":https://www.youtube.com/watch?v=LmCfN5K2jZU - Психотерапевт, сексолог Лариса Штарк рассказала каналу "HarmonyTV" про невидимую проблему 21 века - "порнозависимость".
+Теперь все ссылки на отдельные видео и видео-каналы о Нофапе находятся в этой статье - "https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Видео-и-видеоканалы-про-Нофап-и-смежные-темы":https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Видео-и-видеоканалы-про-Нофап-и-смежные-темы
