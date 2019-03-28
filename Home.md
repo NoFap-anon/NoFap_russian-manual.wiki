@@ -28,7 +28,7 @@
 * [F.A.Q.](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/F.A.Q.)
 * [Информация для начинающих](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Информация-для-начинающих)
 * [Упражнения Кегеля](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Упражнения-Кегеля)
-* [Последствия онанизма](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Последствия-онанизма.)
+* [Последствия онанизма](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Последствия-онанизма)
 * [Материалы о нофапе и мужском здоровье](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Материалы-о-нофапе--и-мужском-здоровье)
 * [Vox populi о Нофапе. Результаты опросника о Нофапе в сентябре 2018 года](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Vox-populi-о-Нофапе.-Результаты-опросника-о-Нофапе-в-сентябре-2018-года)
 * [Результаты опросника о Нофапе в ноябре 2018 года. Vox populi v. 2.0](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Результаты-опросника-о-Нофапе-в-ноябре-2018-года.-Vox-populi-v.-2.0)
