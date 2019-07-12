@@ -48,6 +48,7 @@
 * [Питание. Тестостерон и эстроген](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Питание.-Тестостерон-и-эстроген)
 * [Полезная литература для общего развития](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Полезная-литература-для-общего-развития)
 * [Порнозвезда рассказывает о своей профессии на реддите](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Порнозвезда-рассказывает-о-своей-профессии-на-реддите)
+* [Просмотр порно – это опыт, который взращивает, готовит, учит (grooms) тебя быть куколдом. Равно как и мастурбация](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Просмотр-порно-–-это-опыт,-который-взращивает-готовит-учит-(grooms)-тебя-быть-куколдом.-Равно-как-и-мастурбация)
 * [Реабсорбция семени и её влияние на мужчину](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Реабсорбция-семени-и-её-влияние-на-мужчину)
 * [Секрет успешного нофапа](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Секрет-успешного-нофапа)
 * [Советы для здоровья простаты](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Советы-для-здоровья-простаты)
