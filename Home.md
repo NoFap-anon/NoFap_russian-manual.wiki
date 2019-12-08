@@ -1,5 +1,13 @@
 <a href="https://raw.githubusercontent.com/NoFap-anon/NoFap_russian-manual/master/pics/thread-preview-3.jpg" target="_blank"><img src="https://raw.githubusercontent.com/NoFap-anon/NoFap_russian-manual/master/pics/thread-preview-3.jpg" width="550" height="424"></a>
 
+***
+
+**Большая просьба ко всем неравнодушным нофаперам - проходите опрос в гугл-форме:**
+
+https://forms.gle/4mE9rXFut8VCe3mW7
+
+***
+
 Эта Вики посвящена тематике Нофапа. Ссылки, опыт, рекомендации.
 
 [Шапка Полторахи](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Шапка-Полторахи-(1-страница)) – вся возможная информация, которую удалось выковырять из Архивача и которая, так или иначе, связана с аноном под ником _нофап-1,5-года-бог_, _нофап-1,5-года-кун_ (Полторашка) и другими анонами, чьи отчеты, посты, наблюдения, ссылки и так далее легли в основу этой Вики.
@@ -24,7 +32,15 @@
 * [Шапка Полторахи // 3 страница. Связь возбуждения с раком простаты](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Шапка-Полторахи-(3-страница))
 * [Шапка Полторахи // 4 страница. Последствия мастурбации](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Шапка-Полторахи-(4-страница))
 
-**2. Важные статьи (сначала идут самые важные)**
+**2. Отчеты и истории о Нофапе**
+
+* [205 отзывов анона о нофапе](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/205-отзывов-анона-о-нофапе)
+* [Истории с Антио (1 30)](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Истории-с-Антио-(1-30))
+* [Истории с Антио (31 60)](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Истории-с-Антио-(31-60))
+* [Истории с Антио (61 85)](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Истории-с-Антио-(61-85))
+* [Новые отзывы о нофапе (начиная с сентября 2018 года)](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Новые-отзывы-о-нофапе-(начиная-с-сентября-2018-года))
+
+**3. Важные статьи (сначала идут самые важные)**
 
 * [Альтернативная шапка](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Альтернативная-шапка)
 * [F.A.Q.](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/F.A.Q.)
@@ -40,7 +56,7 @@
 * [Разбор списка из 5 пунктов о «пользе» мастурбации (о факторах рака простаты и простатита)](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Разбор-списка-из-5-пунктов-о-«пользе»-мастурбации-(о-факторах-рака-простаты-и-простатита))
 
 
-**3. Все прочие статьи (в алфавитном порядке)**
+**4. Все прочие статьи (в алфавитном порядке)**
 
 * [Архив нофап тредов (первые 117 тредов)](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Архив-нофап-тредов-(первые-117-тредов))
 * [Женский нофап](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Женский-нофап)
@@ -59,29 +75,21 @@
 * [Фея про размер МПХ и важность нофапа](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Фея-про-размер-МПХ-и-важность-нофапа)
 * [Является ли нофап сектой](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Является-ли-нофап-сектой)
 
-**4. Видео о Нофапе**
+**5. Видео о Нофапе**
 
 * [Видео и видеоканалы про Нофап и смежные темы](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Видео-и-видеоканалы-про-Нофап-и-смежные-темы)
 * [Pink cross и рассказ о порноиндустрии от бывшей порноактрисы](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Pink-cross-и-рассказ-о-порноиндустрии-от-бывшей-порноактрисы)
 * [Метод из фильма «Револьвер»](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Метод-из-фильма-«Револьвер»)
 
-**5. Женский Нофап**
+**6. Женский Нофап**
 
 * [Женский нофап](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Женский-нофап)
 * [Женский взгляд на мужской нофап (перевод трех текстов)](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Женский-взгляд-на-мужской-нофап-(перевод-трех-текстов))
 
-**6. Заметки, новости и прочие локально-актуальные по времени материалы**
+**7. Заметки, новости и прочие локально-актуальные по времени материалы**
 
 * [Реакция порно сайта xHamster на NoNutNovember. 09.11.2018](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Реакция-порно-сайта-xHamster-на-NoNutNovember.-09.11.2018)
 * [Большая ложь или клевета сайта «lenta.ru» о Нофап движении. 11.11.2018](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Большая-ложь-или-клевета-сайта-«lenta.ru»-о-Нофап-движении.-11.11.2018)
-
-**7. Отчеты и истории о Нофапе**
-
-* [205 отзывов анона о нофапе](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/205-отзывов-анона-о-нофапе)
-* [Истории с Антио (1 30)](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Истории-с-Антио-(1-30))
-* [Истории с Антио (31 60)](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Истории-с-Антио-(31-60))
-* [Истории с Антио (61 85)](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Истории-с-Антио-(61-85))
-* [Новые отзывы о нофапе (начиная с сентября 2018 года)](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Новые-отзывы-о-нофапе-(начиная-с-сентября-2018-года))
 
 **Раздел для продвинутых нофаперов**
 
