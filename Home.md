@@ -59,8 +59,8 @@ https://forms.gle/4mE9rXFut8VCe3mW7
 **4. Все прочие статьи (в алфавитном порядке)**
 
 * [Архив нофап тредов (первые 117 тредов)](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Архив-нофап-тредов-(первые-117-тредов))
-* [Женский нофап](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Женский-нофап)
 * [Индуизм о фапе](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Индуизм-о-фапе)
+* [Мем Cumbrain. Происхождение и распространение](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Мем-Cumbrain.-Происхождение-и-распространение)
 * [Нофап юмор](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Нофап-юмор)
 * [Ода Нофапу или Так говорил Нофапустра](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Ода-Нофапу-или-Так-говорил-Нофапустра)
 * [Онкологические болезни «сексуального стресса»](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Онкологические-болезни-«сексуального-стресса»)
@@ -75,6 +75,7 @@ https://forms.gle/4mE9rXFut8VCe3mW7
 * [Фап и рак простаты](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Фап-и-рак-простаты)
 * [Фея про размер МПХ и важность нофапа](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Фея-про-размер-МПХ-и-важность-нофапа)
 * [Является ли нофап сектой](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Является-ли-нофап-сектой)
+* [Le livre sans titre. Брошюра про вред мастурбации из 1830 го года](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Le-livre-sans-titre.-Брошюра-про-вред-мастурбации-из-1830-го-года)
 
 **5. Видео о Нофапе**
 
