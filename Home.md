@@ -54,6 +54,7 @@
 
 * [Архив нофап тредов (первые 117 тредов)](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Архив-нофап-тредов-(первые-117-тредов))
 * [Индуизм о фапе](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Индуизм-о-фапе)
+* [Мем Coomer. Появление и происхождение](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Мем-про-Coomer'а.-Появление-и-происхождение)
 * [Мем Cumbrain. Происхождение и распространение](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Мем-Cumbrain.-Происхождение-и-распространение)
 * [Нофап юмор](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Нофап-юмор)
 * [Ода Нофапу или Так говорил Нофапустра](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Ода-Нофапу-или-Так-говорил-Нофапустра)
