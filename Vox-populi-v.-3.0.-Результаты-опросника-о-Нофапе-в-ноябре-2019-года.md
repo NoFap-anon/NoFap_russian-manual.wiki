@@ -6,11 +6,19 @@
 
 ## 1. Пол
 
+<p align="center">
+<a href="https://raw.githubusercontent.com/NoFap-anon/NoFap_russian-manual/master/pics/nofap-oprosnik-november-2019-1.jpg" target="_blank"><img src="https://raw.githubusercontent.com/NoFap-anon/NoFap_russian-manual/master/pics/nofap-oprosnik-november-2019-1.jpg" width="100%" height="100%"></a>
+</p>
+
 Раньше в этом разделе я шутил про «сосисочные вечеринки». Эта шутка сохранила свою актуальность, но теперь в опросе отметилось хотя бы 4 девушки (2,6 % от всех принявших участие в опросе). Раньше их вообще не было.
 
 Вообще, это очень хорошая и позитивная черта в плане развития Нофап-движения. Может это только мое субъективное мнение, но наличие девушек в той или иной тусовке или движении это признак наличия «здравого зерна» в этом движении. Девушки (в большинстве своем) не будут участвовать в чем-то совсем уж безумном, незаконном или непрактичном. Кроме того, наличие женщин в движении придает ему «легитимности» в глазах окружающих людей потому что такое движение уже выглядит лучше, чем «мужики собрались в кучку и занимаются какой-то антинаучной фигней».
 
 ## 2. Возраст
+
+<p align="center">
+<a href="https://raw.githubusercontent.com/NoFap-anon/NoFap_russian-manual/master/pics/nofap-oprosnik-november-2019-2.jpg" target="_blank"><img src="https://raw.githubusercontent.com/NoFap-anon/NoFap_russian-manual/master/pics/nofap-oprosnik-november-2019-2.jpg" width="100%" height="100%"></a>
+</p>
 
 На этот раз возраст опрошенных распределился по следующим долям:
 
@@ -36,6 +44,10 @@
 Для уточнения этого возрастного распределения нужно проводить новые опросы с большим числом опрошенных.
 
 ## 3. Откуда вы впервые узнали про нофап
+
+<p align="center">
+<a href="https://raw.githubusercontent.com/NoFap-anon/NoFap_russian-manual/master/pics/nofap-oprosnik-november-2019-3.jpg" target="_blank"><img src="https://raw.githubusercontent.com/NoFap-anon/NoFap_russian-manual/master/pics/nofap-oprosnik-november-2019-3.jpg" width="100%" height="100%"></a>
+</p>
 
 Опять же, процентное распределение мало что говорит о популярности тех или иных площадок, но доля двача плавно уменьшается: в первом опроснике эта доля была 60,7 %, во втором 59,3 %, а в третьем – 54,8 %. Это не значит, что тред на дваче становится менее популярным, скорее, это значит, что к опроснику растет доверие на других площадках. 
 
@@ -86,6 +98,10 @@
 
 ## 4. Сколько времени вы знаете о существовании такого явления как Нофап
 
+<p align="center">
+<a href="https://raw.githubusercontent.com/NoFap-anon/NoFap_russian-manual/master/pics/nofap-oprosnik-november-2019-4.jpg" target="_blank"><img src="https://raw.githubusercontent.com/NoFap-anon/NoFap_russian-manual/master/pics/nofap-oprosnik-november-2019-4.jpg" width="100%" height="100%"></a>
+</p>
+
 В этом вопросе доли распределились следующим образом:
 
 1. **Менее полугода** – 27,7 % (24,6 % и 24, 5 % в первом и втором опроснике соответственно);
@@ -100,6 +116,10 @@
 В категории «два года и более» сейчас 33,6 % (было 28 % и 24,4 %). Доля «старичков» растет.
 
 ## 5. Максимальная длительность одного беспрерывного нофапа
+
+<p align="center">
+<a href="https://raw.githubusercontent.com/NoFap-anon/NoFap_russian-manual/master/pics/nofap-oprosnik-november-2019-5.jpg" target="_blank"><img src="https://raw.githubusercontent.com/NoFap-anon/NoFap_russian-manual/master/pics/nofap-oprosnik-november-2019-5.jpg" width="100%" height="100%"></a>
+</p>
 
 Пропорции здесь:
 
@@ -120,6 +140,10 @@
 Нофаперы-герои, кто смог продержаться год или более – 2-4 %.
 
 ## 6. Положительные эффекты от нофапа
+
+<p align="center">
+<a href="https://raw.githubusercontent.com/NoFap-anon/NoFap_russian-manual/master/pics/nofap-oprosnik-november-2019-6.jpg" target="_blank"><img src="https://raw.githubusercontent.com/NoFap-anon/NoFap_russian-manual/master/pics/nofap-oprosnik-november-2019-6.jpg" width="100%" height="100%"></a>
+</p>
 
 По сложившейся традиции, я предлагаю вычленить здесь все положительные эффекты от Нофапа, которые набрали хотя бы в двух опросниках больше 20 % голосов.
 
@@ -158,6 +182,10 @@
 Всего 8 человек из 155 (5 %) отметили, что у них вообще не было положительных эффектов от Нофапа или они их не заметили.
 
 ## 7. Негативные эффекты от нофапа
+
+<p align="center">
+<a href="https://raw.githubusercontent.com/NoFap-anon/NoFap_russian-manual/master/pics/nofap-oprosnik-november-2019-7.jpg" target="_blank"><img src="https://raw.githubusercontent.com/NoFap-anon/NoFap_russian-manual/master/pics/nofap-oprosnik-november-2019-7.jpg" width="100%" height="100%"></a>
+</p>
 
 Здесь предлагаю составить список из всех негативных эффектов, которые набрали 5 % или более в третьем опроснике + отметить моменты из прошлых опросников.
 
@@ -208,6 +236,10 @@
 
 ## 8. Рассказывал ли нофапер о Нофапе своим друзьям-родным и т. д
 
+<p align="center">
+<a href="https://raw.githubusercontent.com/NoFap-anon/NoFap_russian-manual/master/pics/nofap-oprosnik-november-2019-8.jpg" target="_blank"><img src="https://raw.githubusercontent.com/NoFap-anon/NoFap_russian-manual/master/pics/nofap-oprosnik-november-2019-8.jpg" width="100%" height="100%"></a>
+</p>
+
 Здесь голоса распределились в следующем виде:
 
 1. **Нет** – 48,4 % (49,1 % и 43 % в первом и втором опроснике соответственно);
@@ -217,6 +249,10 @@
 Если говорить грубо, то получается, что и в 2018 и в 2019 году нофапер в 50% случаев предпочитал не рассказывать окружающим о Нофапе, а в 50 % случаев делился информацией о всем этом деле. И где-то 10 % из тех, кто делился информацией с окружающими, предпочитали делать это только в отношении своего любимого человека.
 
 ## 9. Сколько времени вы тратили раньше на один условный «сеанс онанизма»
+
+<p align="center">
+<a href="https://raw.githubusercontent.com/NoFap-anon/NoFap_russian-manual/master/pics/nofap-oprosnik-november-2019-9.jpg" target="_blank"><img src="https://raw.githubusercontent.com/NoFap-anon/NoFap_russian-manual/master/pics/nofap-oprosnik-november-2019-9.jpg" width="100%" height="100%"></a>
+</p>
 
 Что имеем тут в плане чисел:
 
@@ -237,6 +273,10 @@
 А есть еще те, кто тратит на один «сеанс» по несколько часов (от часа и более тратили время 12,2 % нофаперов).
 
 ## 10. На какой контент вы чаще всего онанировали раньше
+
+<p align="center">
+<a href="https://raw.githubusercontent.com/NoFap-anon/NoFap_russian-manual/master/pics/nofap-oprosnik-november-2019-10.jpg" target="_blank"><img src="https://raw.githubusercontent.com/NoFap-anon/NoFap_russian-manual/master/pics/nofap-oprosnik-november-2019-10.jpg" width="100%" height="100%"></a>
+</p>
 
 Здесь заканчивается информация из первого опросника. Остается информация только из второго и третьего (текущего).
 
@@ -277,6 +317,10 @@
 Про четвертый пункт – без комментариев. По большому счету, что рука, что это резин-техническое изделие… Разницы нет.
 
 ## 11. Что вы делаете чтобы не сорваться здесь и сейчас
+
+<p align="center">
+<a href="https://raw.githubusercontent.com/NoFap-anon/NoFap_russian-manual/master/pics/nofap-oprosnik-november-2019-11.jpg" target="_blank"><img src="https://raw.githubusercontent.com/NoFap-anon/NoFap_russian-manual/master/pics/nofap-oprosnik-november-2019-11.jpg" width="100%" height="100%"></a>
+</p>
 
 Как ответы голосовавших распределились в этом вопросе:
 
@@ -330,6 +374,10 @@
 
 ## 12. Что вы делаете для борьбы с мастурбацией на долгой перспективе
 
+<p align="center">
+<a href="https://raw.githubusercontent.com/NoFap-anon/NoFap_russian-manual/master/pics/nofap-oprosnik-november-2019-12.jpg" target="_blank"><img src="https://raw.githubusercontent.com/NoFap-anon/NoFap_russian-manual/master/pics/nofap-oprosnik-november-2019-12.jpg" width="100%" height="100%"></a>
+</p>
+
 1. **Стараюсь вести жизнь трудоголика - побольше учебы или/и работы, чтобы не оставалось времени на эту привычку.** 46,5 % (50,6 %);
 2. **Придерживаюсь ЗОЖа - диеты, правильный сон, физ. нагрузки и т.д.** 43,2 % (55,3 %);
 3. **Ищу опору в рациональном - научные статьи и книги о биологии, медицине вообще и о вреде онанизма в частности.** 36,8 % (28,2 %);
@@ -366,6 +414,10 @@
 19. «Просто отговариваю себя, когда возникает желание».
  
 ## 13. Увеличилась ли ваша продуктивность при занятиях физическими упражнениями, на учебе и работе во время нофапа
+
+<p align="center">
+<a href="https://raw.githubusercontent.com/NoFap-anon/NoFap_russian-manual/master/pics/nofap-oprosnik-november-2019-13.jpg" target="_blank"><img src="https://raw.githubusercontent.com/NoFap-anon/NoFap_russian-manual/master/pics/nofap-oprosnik-november-2019-13.jpg" width="100%" height="100%"></a>
+</p>
 
 Здесь заканчивается информация и из второго опросника. Остается информация только из третьего.
 
