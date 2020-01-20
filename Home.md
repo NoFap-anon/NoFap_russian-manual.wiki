@@ -40,6 +40,7 @@
 * [F.A.Q.](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/F.A.Q.)
 * [Информация для начинающих](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Информация-для-начинающих)
 * [Упражнения Кегеля](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Упражнения-Кегеля)
+* [Питание. Тестостерон и эстроген](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Питание.-Тестостерон-и-эстроген)
 * [Последствия онанизма](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Последствия-онанизма)
 * [Материалы о нофапе и мужском здоровье](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Материалы-о-нофапе--и-мужском-здоровье)
 * [Перевод статьи «Inside NoFap». C чего все начиналось](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Перевод-статьи-«Inside-NoFap».-C-чего-все-начиналось)
@@ -51,6 +52,7 @@
 **4. Все прочие статьи (в алфавитном порядке)**
 
 * [Архив нофап тредов (первые 117 тредов)](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Архив-нофап-тредов-(первые-117-тредов))
+* [Волосы, кальцификация и Нофап](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Волосы,-кальцификация-и-Нофап)
 * [Индуизм о фапе](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Индуизм-о-фапе)
 * [Мем Coomer. Появление и происхождение](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Мем-про-Coomer'а.-Появление-и-происхождение)
 * [Мем Cumbrain. Происхождение и распространение](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Мем-Cumbrain.-Происхождение-и-распространение)
@@ -58,7 +60,6 @@
 * [Ода Нофапу или Так говорил Нофапустра](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Ода-Нофапу-или-Так-говорил-Нофапустра)
 * [Онкологические болезни «сексуального стресса»](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Онкологические-болезни-«сексуального-стресса»)
 * [Паста о том, как получить ощутимый результат от нофапа](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Паста-о-том,-как-получить-ощутимый-результат-от-нофапа)
-* [Питание. Тестостерон и эстроген](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Питание.-Тестостерон-и-эстроген)
 * [Полезная литература для общего развития](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Полезная-литература-для-общего-развития)
 * [Порнозвезда рассказывает о своей профессии на реддите](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Порнозвезда-рассказывает-о-своей-профессии-на-реддите)
 * [Просмотр порно – это опыт, который взращивает, готовит, учит (grooms) тебя быть куколдом. Равно как и мастурбация](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Просмотр-порно-–-это-опыт,-который-взращивает,-готовит,-учит-(grooms)-тебя-быть-куколдом.-Равно-как-и-мастурбация)
