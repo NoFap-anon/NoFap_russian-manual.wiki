@@ -32,6 +32,7 @@
 * [Истории с Антио (1 30)](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Истории-с-Антио-(1-30))
 * [Истории с Антио (31 60)](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Истории-с-Антио-(31-60))
 * [Истории с Антио (61 85)](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Истории-с-Антио-(61-85))
+* [Отзывы о нофапе из треда на дваче (139 отчетов, 2019 год)](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Отзывы-о-нофапе-из-треда-на-дваче-(139-отчетов,-2019-год))
 * [Новые отзывы о нофапе (начиная с сентября 2018 года)](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Новые-отзывы-о-нофапе-(начиная-с-сентября-2018-года))
 
 **3. Важные статьи (сначала идут самые важные)**
