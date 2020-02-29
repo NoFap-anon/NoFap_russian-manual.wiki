@@ -53,7 +53,7 @@
 **4. Все прочие статьи (в алфавитном порядке)**
 
 * [27 причин бросить просмотр порно или 27 плюсов от Нофапа](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/27-причин-бросить-просмотр-порно-или-27-плюсов-от-Нофапа)
-* [Архив нофап тредов (первые 117 тредов)](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Архив-нофап-тредов-(первые-117-тредов))
+* [Архив Нофап тредов (первые 300 тредов)](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Архив-Нофап-тредов-(первые-300-тредов))
 * [Волосы, кальцификация и Нофап](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Волосы,-кальцификация-и-Нофап)
 * [Индуизм о фапе](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Индуизм-о-фапе)
 * [Мем Coomer. Появление и происхождение](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Мем-про-Coomer'а.-Появление-и-происхождение)
