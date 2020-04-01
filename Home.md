@@ -45,6 +45,7 @@
 * [Питание. Тестостерон и эстроген](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Питание.-Тестостерон-и-эстроген)
 * [Последствия онанизма](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Последствия-онанизма)
 * [Материалы о нофапе и мужском здоровье](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Материалы-о-нофапе--и-мужском-здоровье)
+* [Нофап глоссарий](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Нофап-глоссарий)
 * [Перевод статьи «Inside NoFap». C чего все начиналось](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Перевод-статьи-«Inside-NoFap».-C-чего-все-начиналось)
 * [Софт, хард и сервисы полезные при Нофапе](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Софт,-хард-и-сервисы-полезные-при-Нофапе)
 * [Книги о нофапе, мастурбации и онанизме. Что есть на рынке на момент сентября 2018 года](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Книги-о-нофапе,-мастурбации-и-онанизме.-Что-есть-на-рынке-на-момент-сентября-2018-года)
