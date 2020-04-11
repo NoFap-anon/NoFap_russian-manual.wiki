@@ -47,9 +47,9 @@
 * [Материалы о нофапе и мужском здоровье](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Материалы-о-нофапе--и-мужском-здоровье)
 * [Нофап глоссарий](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Нофап-глоссарий)
 * [Перевод статьи «Inside NoFap». C чего все начиналось](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Перевод-статьи-«Inside-NoFap».-C-чего-все-начиналось)
+* [Научные статьи и Нофап](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Научные-статьи-и-Нофап)
 * [Софт, хард и сервисы полезные при Нофапе](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Софт,-хард-и-сервисы-полезные-при-Нофапе)
 * [Книги о нофапе, мастурбации и онанизме. Что есть на рынке на момент сентября 2018 года](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Книги-о-нофапе,-мастурбации-и-онанизме.-Что-есть-на-рынке-на-момент-сентября-2018-года)
-* [Разбор списка из 5 пунктов о «пользе» мастурбации](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Разбор-списка-из-5-пунктов-о-«пользе»-мастурбации)
 
 **4. Все прочие статьи (в алфавитном порядке)**
 
@@ -66,6 +66,7 @@
 * [Полезная литература для общего развития](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Полезная-литература-для-общего-развития)
 * [Порнозвезда рассказывает о своей профессии на реддите](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Порнозвезда-рассказывает-о-своей-профессии-на-реддите)
 * [Просмотр порно – это опыт, который взращивает, готовит, учит (grooms) тебя быть куколдом. Равно как и мастурбация](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Просмотр-порно-–-это-опыт,-который-взращивает,-готовит,-учит-(grooms)-тебя-быть-куколдом.-Равно-как-и-мастурбация)
+* [Разбор списка из 5 пунктов о «пользе» мастурбации](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Разбор-списка-из-5-пунктов-о-«пользе»-мастурбации)
 * [Реабсорбция семени и её влияние на мужчину](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Реабсорбция-семени-и-её-влияние-на-мужчину)
 * [Секрет успешного нофапа](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Секрет-успешного-нофапа)
 * [Советы для здоровья простаты](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Советы-для-здоровья-простаты)
