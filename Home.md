@@ -35,6 +35,7 @@
 * [Отзывы о Нофапе из треда на дваче (187 отчетов, 2018 год)](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Отзывы-о-Нофапе-из-треда-на-дваче-(187-отчетов,-2018-год))
 * [Отзывы о нофапе из треда на дваче (139 отчетов, 2019 год)](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Отзывы-о-нофапе-из-треда-на-дваче-(139-отчетов,-2019-год))
 * [Англоязычные отчеты о Нофапе (ссылки)](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Англоязычные-отчеты-о-Нофапе-(ссылки))
+* [Отчеты анона под ником Slovenka](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Отчеты-анона-под-ником-Slovenka)
 
 **3. Важные статьи (сначала идут самые важные)**
 
