@@ -87,9 +87,10 @@ A: У нас есть целая подборка статей с отчетам
 2. [Истории с Антио (1-30)](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Истории-с-Антио-(1-30))
 3. [Истории с Антио (31-60)](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Истории-с-Антио-(31-60))
 4. [Истории с Антио (61-85)](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Истории-с-Антио-(61-85))
-5. [Отзывы о Нофапе из треда на дваче (187 отчетов, 2018 год)](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Отзывы-о-Нофапе-из-треда-на-дваче-(187-отчетов,-2018-год))
-6. [Отзывы о нофапе из треда на дваче (139 отчетов, 2019 год)](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Отзывы-о-нофапе-из-треда-на-дваче-(139-отчетов,-2019-год))
+5. [Отчеты о Нофапе из треда на дваче (187 отчетов, 2018 год)](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Отчеты-о-Нофапе-из-треда-на-дваче-(187-отчетов,-2018-год))
+6. [Отчеты о Нофапе из треда на дваче (139 отчетов, 2019 год)](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Отчеты-о-Нофапе-из-треда-на-дваче-(139-отчетов,-2019-год))
 7. [Англоязычные отчеты о Нофапе (ссылки)](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Англоязычные-отчеты-о-Нофапе-(ссылки))
+8. [Отчеты анона под ником Slovenka](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Отчеты-анона-под-ником-Slovenka)
 
 <a href="#faq-anchor-link-beginning">Наверх</a><br>
 
