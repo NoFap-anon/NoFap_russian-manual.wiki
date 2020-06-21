@@ -16,6 +16,7 @@
 14. <a href="#faq-anchor-link-youtube">Есть что-то посмотреть на тему Нофапа на ютубе?</a><br>
 15. <a href="#faq-anchor-link-books">Какие-нибудь книги про Нофап есть?</a><br>
 16. <a href="#faq-anchor-link-esoteric">А что-то из области эзотерики у вас есть?</a><br>
+17. <a href="#faq-anchor-link-pollutions">А что насчет поллюций?</a><br>
 
 ***
 
@@ -200,6 +201,14 @@ A: Не совсем про Нофап, но есть что почитать - 
 **Q: А что-то из области эзотерики у вас есть?**<a id="faq-anchor-link-esoteric"/>
 
 A: Первая статья, в будущем, надеюсь, будет создан полноценный раздел - [Эзотерика и сексуальная привлекательность или наблюдения за пупком](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Эзотерика-и-сексуальная-привлекательность-или-наблюдения-за-пупком)
+
+<a href="#faq-anchor-link-beginning">Наверх</a><br>
+
+***
+
+**Q: А что насчет поллюций?**<a id="faq-anchor-link-pollutions"/>
+
+A: Нормальное явление, не является срывом. Если у вас на Нофапе нет поллюций - это тоже норма. Подробнее - [Поллюции и Нофап](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Поллюции-и-Нофап)
 
 <a href="#faq-anchor-link-beginning">Наверх</a><br>
 
