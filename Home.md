@@ -49,7 +49,6 @@
 * [Нофап глоссарий](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Нофап-глоссарий)
 * [Перевод статьи «Inside NoFap». C чего все начиналось](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Перевод-статьи-«Inside-NoFap».-C-чего-все-начиналось)
 * [Софт, хард и сервисы полезные при Нофапе](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Софт,-хард-и-сервисы-полезные-при-Нофапе)
-* [Книги о нофапе, мастурбации и онанизме. Что есть на рынке на момент сентября 2018 года](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Книги-о-нофапе,-мастурбации-и-онанизме.-Что-есть-на-рынке-на-момент-сентября-2018-года)
 
 **4. Все прочие статьи (в алфавитном порядке)**
 
@@ -88,19 +87,24 @@
 * [Вероятная связь низкого тестостерона и коронавируса COVID 19](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Вероятная-связь-низкого-тестостерона-и-коронавируса-COVID-19)
 * [Тестостерон и коронавирус Covid 19. Pro et contra](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Тестостерон-и-коронавирус-Covid-19.-Pro-et-contra)
 
-**7. Опросники в гугл-форме о Нофапе**
+**7. Книги о Нофапе**
+
+* [Книги о нофапе, мастурбации и онанизме. Что есть на рынке на момент сентября 2018 года](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Книги-о-нофапе,-мастурбации-и-онанизме.-Что-есть-на-рынке-на-момент-сентября-2018-года)
+* [«Онанизм» Самюэля Тиссо. Адаптированная версия](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/«Онанизм»-Самюэля-Тиссо.-Адаптированная-версия)
+
+**8. Опросники в гугл-форме о Нофапе**
 
 * [Vox populi о Нофапе. Результаты опросника о Нофапе в сентябре 2018 года](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Vox-populi-о-Нофапе.-Результаты-опросника-о-Нофапе-в-сентябре-2018-года)
 * [Результаты опросника о Нофапе в ноябре 2018 года. Vox populi v. 2.0](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Результаты-опросника-о-Нофапе-в-ноябре-2018-года.-Vox-populi-v.-2.0)
 * [Vox populi v. 3.0. Результаты опросника о Нофапе в ноябре 2019 года](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Vox-populi-v.-3.0.-Результаты-опросника-о-Нофапе-в-ноябре-2019-года)
 
-**8. Видео о Нофапе**
+**9. Видео о Нофапе**
 
 * [Видео и видеоканалы про Нофап и смежные темы](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Видео-и-видеоканалы-про-Нофап-и-смежные-темы)
 * [Pink cross и рассказ о порноиндустрии от бывшей порноактрисы](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Pink-cross-и-рассказ-о-порноиндустрии-от-бывшей-порноактрисы)
 * [Метод из фильма «Револьвер»](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Метод-из-фильма-«Револьвер»)
 
-**9. Заметки, новости и прочие локально-актуальные по времени материалы**
+**10. Заметки, новости и прочие локально-актуальные по времени материалы**
 
 * [Реакция порно сайта xHamster на NoNutNovember. 09.11.2018](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Реакция-порно-сайта-xHamster-на-NoNutNovember.-09.11.2018)
 * [Большая ложь или клевета сайта «lenta.ru» о Нофап движении. 11.11.2018](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Большая-ложь-или-клевета-сайта-«lenta.ru»-о-Нофап-движении.-11.11.2018)
