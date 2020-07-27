@@ -34,6 +34,7 @@
 * [Истории с Антио (61-85)](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Истории-с-Антио-(61-85))
 * [Отчеты о Нофапе из треда на дваче (187 отчетов, 2018 год)](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Отчеты-о-Нофапе-из-треда-на-дваче-(187-отчетов,-2018-год))
 * [Отчеты о Нофапе из треда на дваче (139 отчетов, 2019 год)](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Отчеты-о-Нофапе-из-треда-на-дваче-(139-отчетов,-2019-год))
+* [Отчеты с Реддита](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Отчеты-с-Реддита)
 * [Англоязычные отчеты о Нофапе (ссылки)](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Англоязычные-отчеты-о-Нофапе-(ссылки))
 * [Отчеты анона под ником Slovenka](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Отчеты-анона-под-ником-Slovenka)
 
