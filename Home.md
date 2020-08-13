@@ -50,6 +50,7 @@
 * [Нофап глоссарий](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Нофап-глоссарий)
 * [Перевод статьи «Inside NoFap». C чего все начиналось](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Перевод-статьи-«Inside-NoFap».-C-чего-все-начиналось)
 * [Софт, хард и сервисы полезные при Нофапе](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Софт,-хард-и-сервисы-полезные-при-Нофапе)
+* [Сколько времени нужно для восстановления от порнозависимости](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Сколько-времени-нужно-для-восстановления-от-порнозависимости)
 
 **4. Все прочие статьи (в алфавитном порядке)**
 
