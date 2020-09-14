@@ -110,9 +110,10 @@
 
 **10. Заметки, новости и прочие локально-актуальные по времени материалы**
 
-* [Реакция порно сайта xHamster на NoNutNovember. 09.11.2018](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Реакция-порно-сайта-xHamster-на-NoNutNovember.-09.11.2018)
-* [Большая ложь или клевета сайта «lenta.ru» о Нофап движении. 11.11.2018](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Большая-ложь-или-клевета-сайта-«lenta.ru»-о-Нофап-движении.-11.11.2018)
+* [NoFap LLC и Александр Роудс добиваются существенного возмещения ущерба за клевету и извинений от Scram News. 14.09.2020](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/NoFap-LLC-и-Александр-Роудс-добиваются-существенного-возмещения-ущерба-за-клевету-и-извинений-от-Scram-News.-14.09.2020)
 * [С новым 2020 годом! (31.12.2019)](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/С-новым-2020-годом!-(31.12.2019))
+* [Большая ложь или клевета сайта «lenta.ru» о Нофап движении. 11.11.2018](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Большая-ложь-или-клевета-сайта-«lenta.ru»-о-Нофап-движении.-11.11.2018)
+* [Реакция порно сайта xHamster на NoNutNovember. 09.11.2018](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Реакция-порно-сайта-xHamster-на-NoNutNovember.-09.11.2018)
 
 ***
 
