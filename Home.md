@@ -73,6 +73,7 @@
 * [Секрет успешного нофапа](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Секрет-успешного-нофапа)
 * [Советы для здоровья простаты](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Советы-для-здоровья-простаты)
 * [Так говорил Нофапустра](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Так-говорил-Нофапустра)
+* [Теория устранения срывов](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Теория-устранения-срывов)
 * [Фап и рак простаты](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Фап-и-рак-простаты)
 * [Фея про размер МПХ и важность нофапа](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Фея-про-размер-МПХ-и-важность-нофапа)
 * [Является ли нофап сектой](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Является-ли-нофап-сектой)
