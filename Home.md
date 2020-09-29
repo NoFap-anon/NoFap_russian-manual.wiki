@@ -89,6 +89,7 @@
 **6. Научные исследования и Нофап**
 
 * [Научные исследования и Нофап](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Научные-исследования-и-Нофап)
+* [Прочие научные исследования](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Прочие-научные-исследования)
 * [Вероятная связь низкого тестостерона и коронавируса COVID 19](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Вероятная-связь-низкого-тестостерона-и-коронавируса-COVID-19)
 * [Тестостерон и коронавирус Covid 19. Pro et contra](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Тестостерон-и-коронавирус-Covid-19.-Pro-et-contra)
 
