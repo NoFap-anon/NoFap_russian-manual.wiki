@@ -65,6 +65,7 @@
 * [Нофап юмор](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Нофап-юмор)
 * [Онкологические болезни «сексуального стресса»](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Онкологические-болезни-«сексуального-стресса»)
 * [Паста о том, как получить ощутимый результат от нофапа](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Паста-о-том,-как-получить-ощутимый-результат-от-нофапа)
+* [Перевод с сайта BBC.co.uk. Как я год жил без мастурбации](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Перевод-с-сайта-BBC.co.uk.-Как-я-год-жил-без-мастурбации)
 * [Поллюции и Нофап](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Поллюции-и-Нофап)
 * [Порнозвезда рассказывает о своей профессии на реддите](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Порнозвезда-рассказывает-о-своей-профессии-на-реддите)
 * [Почему наша сексуальность пошла по пизде или Как здоровых мужчин сменили бета куколды](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Почему-наша-сексуальность-пошла-по-пизде-или-Как-здоровых-мужчин-сменили-бета-куколды)
