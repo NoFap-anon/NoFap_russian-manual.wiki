@@ -17,7 +17,9 @@
 5. Мы открыты для людей всех возрастов и всех уровней достатка.
 6. Мы открыты для людей всех сексуальных ориентаций (при условии, что они в рамках площадки не будут нарушать законодательство РФ о запрете гей-пропаганды).
 
-Навигация по вики:
+***
+
+Навигация по вики (ссылки на некоторые статьи могут встречаться более 1 раза):
 
 **1. Шапка Полторашки**
 
@@ -122,6 +124,26 @@
 * [С новым 2020 годом! (31.12.2019)](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/С-новым-2020-годом!-(31.12.2019))
 * [Большая ложь или клевета сайта «lenta.ru» о Нофап движении. 11.11.2018](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Большая-ложь-или-клевета-сайта-«lenta.ru»-о-Нофап-движении.-11.11.2018)
 * [Реакция порно сайта xHamster на NoNutNovember. 09.11.2018](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Реакция-порно-сайта-xHamster-на-NoNutNovember.-09.11.2018)
+
+**11. Переводы**
+
+* [Перевод отчета пользователя Bfamilyspeaks из сабреддита Semen-Retention](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Отчеты-с-Реддита)
+* [Перевод статьи «Inside NoFap» с сайта Buisness insider](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Перевод-статьи-«Inside-NoFap».-C-чего-все-начиналось)
+* [Перевод статьи «27 плюсов от Нофапа» с сайта AntiDopamine.com](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/27-причин-бросить-просмотр-порно-или-27-плюсов-от-Нофапа)
+* [Перевод статьи «5 этапов Нофапа» с сайта Mr Mind Blowing: A Blog Dedicated To NoFap](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/5-этапов-Нофапа-или-Когда-я-получу-суперсилы)
+* [Перевод статьи про Coomer-мем с сайта knowyourmeme.com](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Мем-про-Coomer'а.-Появление-и-происхождение)
+* [Перевод статьи про Cumbrain-мем с сайта knowyourmeme.com](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Мем-Cumbrain.-Происхождение-и-распространение)
+* [Перевод статьи «Как я год жил без мастурбации» с сайта BBC.co.uk](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Перевод-с-сайта-BBC.co.uk.-Как-я-год-жил-без-мастурбации)
+* [Перевод поста порнозвезды с АскРеддита](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Порнозвезда-рассказывает-о-своей-профессии-на-реддите)
+* [Перевод поста «Почему наша сексуальность пошла по пизде» анона с форчана](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Почему-наша-сексуальность-пошла-по-пизде-или-Как-здоровых-мужчин-сменили-бета-куколды)
+* [Перевод поста «Просмотр порно – это опыт, который взращивает, готовит, учит (grooms) тебя быть куколдом» пользователя assad333234 с сабреддита CuckoldPsychology](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Просмотр-порно-–-это-опыт,-который-взращивает,-готовит,-учит-(grooms)-тебя-быть-куколдом.-Равно-как-и-мастурбация)
+* [Перевод трех постов о женском взгляде на мужской нофап от пользовательниц Реддита](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Женский-взгляд-на-мужской-нофап-(перевод-трех-текстов))
+* [Перевод статьи «Что заставляет женщин присоединяться к Нофап движению» с сайта The Guardian](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Что-заставляет-женщин-присоединяться-к-Нофап-движению)
+* [Перевод статьи «Male coronavirus patients with low testosterone levels are MORE likely to die from COVID-19, German hospital finds» с сайта  Daily Mail и описанного в статье исследования](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Вероятная-связь-низкого-тестостерона-и-коронавируса-COVID-19)
+* [Перевод статьи-метаанализа «Testosterone, a key hormone in the context of COVID-19 pandemic» с Пабмеда](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Тестостерон-и-коронавирус-Covid-19.-Pro-et-contra)
+* [Перевод основных моментов из видео «Ex Porn Star Presents The Truth About Pornography to Students at Christian High School»](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Pink-cross-и-рассказ-о-порноиндустрии-от-бывшей-порноактрисы)
+* [Перевод статьи «Press Release: NoFap LLC and Alexander Rhodes secure substantial libel damages and apology from Scram News» с сайта brettwilson.co.uk](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/NoFap-LLC-и-Александр-Роудс-добиваются-существенного-возмещения-ущерба-за-клевету-и-извинений-от-Scram-News.-14.09.2020)
+* [Перевод поста «Part 3 - Strengthening Your Aura and Personal Magnetism» пользователя Fusion_Health с сабреддита Semenretention](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Усиление-ауры-и-личного-магнетизма)
 
 ***
 
