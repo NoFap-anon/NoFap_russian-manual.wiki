@@ -124,6 +124,7 @@
 * [С новым 2020 годом! (31.12.2019)](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/С-новым-2020-годом!-(31.12.2019))
 * [Большая ложь или клевета сайта «lenta.ru» о Нофап движении. 11.11.2018](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Большая-ложь-или-клевета-сайта-«lenta.ru»-о-Нофап-движении.-11.11.2018)
 * [Реакция порно сайта xHamster на NoNutNovember. 09.11.2018](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Реакция-порно-сайта-xHamster-на-NoNutNovember.-09.11.2018)
+* [Всякие ссылки](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Всякие-ссылки)
 
 **11. Переводы**
 
