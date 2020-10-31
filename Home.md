@@ -75,6 +75,7 @@
 * [Разбор списка из 5 пунктов о «пользе» мастурбации](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Разбор-списка-из-5-пунктов-о-«пользе»-мастурбации)
 * [Реабсорбция семени и её влияние на мужчину](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Реабсорбция-семени-и-её-влияние-на-мужчину)
 * [Секрет успешного нофапа](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Секрет-успешного-нофапа)
+* [Секс и мастурбация. О различиях между ними](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Секс-и-мастурбация.-О-различиях-между-ними)
 * [Советы для здоровья простаты](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Советы-для-здоровья-простаты)
 * [Так говорил Нофапустра](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Так-говорил-Нофапустра)
 * [Теория устранения срывов](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Теория-устранения-срывов)
