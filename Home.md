@@ -83,6 +83,7 @@
 * [Фея про размер МПХ и важность нофапа](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Фея-про-размер-МПХ-и-важность-нофапа)
 * [Является ли нофап сектой](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Является-ли-нофап-сектой)
 * [Le livre sans titre. Брошюра про вред мастурбации из 1830 го года](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Le-livre-sans-titre.-Брошюра-про-вред-мастурбации-из-1830-го-года)
+* [No Nut November или Недрочябрь. Что это, как это появилось и что представляет из себя на сегодняшний день](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/No-Nut-November-или-Недрочябрь.-Что-это,-как-это-появилось-и-что-представляет-из-себя-на-сегодняшний-день)
 
 **5. Женский Нофап**
 
