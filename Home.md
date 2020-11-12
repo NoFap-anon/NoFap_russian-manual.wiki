@@ -148,6 +148,7 @@
 * [Перевод основных моментов из видео «Ex Porn Star Presents The Truth About Pornography to Students at Christian High School»](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Pink-cross-и-рассказ-о-порноиндустрии-от-бывшей-порноактрисы)
 * [Перевод статьи «Press Release: NoFap LLC and Alexander Rhodes secure substantial libel damages and apology from Scram News» с сайта brettwilson.co.uk](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/NoFap-LLC-и-Александр-Роудс-добиваются-существенного-возмещения-ущерба-за-клевету-и-извинений-от-Scram-News.-14.09.2020)
 * [Перевод поста «Part 3 - Strengthening Your Aura and Personal Magnetism» пользователя Fusion_Health с сабреддита Semenretention](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Усиление-ауры-и-личного-магнетизма)
+* [Перевод с сайта Russia Today. Нофап не сделает вас нацистом. Почему мейнстримные медиа не могут справиться с антимастурбационными активистами в Интернете](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Перевод-с-сайта-Russia-Today.-Нофап-не-сделает-вас-нацистом.-Почему-мейнстримные-медиа-не-могут-справиться-с-антимастурбационными-активистами-в-Интернете)
 
 ***
 
