@@ -8,11 +8,15 @@
 
 Cumbrain это сленговое выражение, которое используется для обозначения человека, который имеет пристрастие к порнографии или/и мастурбации, что, как считается (в Нофап-сообществе), приводит к уменьшению умственных способностей из-за слишком большого сосредоточения на сексуальных аспектах жизни. Этот мем появился в мае 2019 года и стал очень популярным на многих досках 4chan’а.
 
+<a href="https://raw.githubusercontent.com/NoFap-anon/NoFap_russian-manual/master/pics/Cumbrain-1.jpg" target="_blank"><img src="https://raw.githubusercontent.com/NoFap-anon/NoFap_russian-manual/master/pics/Cumbrain-1.jpg" width="689" height="346"></a>
+
 ## Происхождение
 
 Первое упоминание слова «Cumbrain» в значении «порнозависимый человек» может быть найдено еще в 2012 году в посте анона в разделе /co/ (доска про комиксы и рисунки; (3)). Однако, это слово не было слишком популярно до мая 2019 года.
 
 6 мая 2019 года анон запостил в разделе /lit/ (раздел, посвященная литературе) первую картинку, на которой был изображен Cumbrain (4), а спустя несколько часов посты с этим изображением распространились по всему разделу.
+
+<a href="https://raw.githubusercontent.com/NoFap-anon/NoFap_russian-manual/master/pics/Cumbrain-2.jpg" target="_blank"><img src="https://raw.githubusercontent.com/NoFap-anon/NoFap_russian-manual/master/pics/Cumbrain-2.jpg" width="638" height="359"></a>
 
 ## Распространение
 
