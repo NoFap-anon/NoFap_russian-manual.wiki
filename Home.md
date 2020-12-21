@@ -25,14 +25,14 @@
 
 Навигация по вики (ссылки на некоторые статьи могут встречаться более 1 раза):
 
-**1. Шапка Полторашки**
+### 1. Шапка Полторашки
 
 * [Шапка Полторахи // 1 страница](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Шапка-Полторахи-(1-страница))
 * [Шапка Полторахи // 2 страница. Рекомендации начинающим](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Шапка-Полторахи-(2-страница))
 * [Шапка Полторахи // 3 страница. Связь возбуждения с раком простаты](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Шапка-Полторахи-(3-страница))
 * [Шапка Полторахи // 4 страница. Последствия мастурбации](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Шапка-Полторахи-(4-страница))
 
-**2. Отчеты и истории о Нофапе**
+### 2. Отчеты и истории о Нофапе
 
 * [205 отзывов анона о нофапе](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/205-отзывов-анона-о-нофапе)
 * [Истории с Антио (1-30)](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Истории-с-Антио-(1-30))
@@ -44,7 +44,7 @@
 * [Англоязычные отчеты о Нофапе (ссылки)](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Англоязычные-отчеты-о-Нофапе-(ссылки))
 * [Отчеты анона под ником Slovenka](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Отчеты-анона-под-ником-Slovenka)
 
-**3. Важные статьи (сначала идут самые важные)**
+### 3. Важные статьи (сначала идут самые важные)
 
 * [F.A.Q.](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/F.A.Q.)
 * [F.A.Q. треда от 2015 года](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/F.A.Q.-треда-от-2015-года)
@@ -60,7 +60,7 @@
 * [Сколько времени нужно для восстановления от порнозависимости](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Сколько-времени-нужно-для-восстановления-от-порнозависимости)
 * [Советы Полторашки для уменьшения количества срывов](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Советы-Полторашки-для-уменьшения-количества-срывов)
 
-**4. Все прочие статьи (в алфавитном порядке)**
+### 4. Все прочие статьи (в алфавитном порядке)
 
 * [27 причин бросить просмотр порно или 27 плюсов от Нофапа](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/27-причин-бросить-просмотр-порно-или-27-плюсов-от-Нофапа)
 * [5 этапов Нофапа или Когда я получу суперсилы](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/5-этапов-Нофапа-или-Когда-я-получу-суперсилы)
@@ -92,13 +92,13 @@
 * [Le livre sans titre. Брошюра про вред мастурбации из 1830 го года](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Le-livre-sans-titre.-Брошюра-про-вред-мастурбации-из-1830-го-года)
 * [No Nut November или Недрочябрь. Что это, как это появилось и что представляет из себя на сегодняшний день](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/No-Nut-November-или-Недрочябрь.-Что-это,-как-это-появилось-и-что-представляет-из-себя-на-сегодняшний-день)
 
-**5. Женский Нофап**
+### 5. Женский Нофап
 
 * [Женский нофап](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Женский-нофап)
 * [Женский взгляд на мужской нофап (перевод трех текстов)](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Женский-взгляд-на-мужской-нофап-(перевод-трех-текстов))
 * [Что заставляет женщин присоединяться к Нофап движению](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Что-заставляет-женщин-присоединяться-к-Нофап-движению)
 
-**6. Научные исследования и Нофап**
+### 6. Научные исследования и Нофап
 
 * [Научные исследования и Нофап. Малая форма || Только результаты](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Научные-исследования-и-Нофап.-Малая-форма)
 * [Научные исследования и Нофап. Средняя форма || Выдержки из разделов «Резюме», «Методы», «Результаты» и «Заключение»](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Научные-исследования-и-Нофап.-Средняя-форма)
@@ -107,7 +107,7 @@
 * [Вероятная связь низкого тестостерона и коронавируса COVID 19](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Вероятная-связь-низкого-тестостерона-и-коронавируса-COVID-19)
 * [Тестостерон и коронавирус Covid 19. Pro et contra](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Тестостерон-и-коронавирус-Covid-19.-Pro-et-contra)
 
-**7. Книги о Нофапе**
+### 7. Книги о Нофапе
 
 * [Полезная литература для общего развития](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Полезная-литература-для-общего-развития)
 * [Обзор книги «История целибата» Элизабет Эббот](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Обзор-книги-«История-целибата»-Элизабет-Эббот)
@@ -115,19 +115,19 @@
 * [«Онанизм» Самюэля Тиссо. Адаптированная версия](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/«Онанизм»-Самюэля-Тиссо.-Адаптированная-версия)
 * [Книги о нофапе, мастурбации и онанизме. Что есть на рынке на момент сентября 2018 года](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Книги-о-нофапе,-мастурбации-и-онанизме.-Что-есть-на-рынке-на-момент-сентября-2018-года)
 
-**8. Опросники в гугл-форме о Нофапе**
+### 8. Опросники в гугл-форме о Нофапе
 
 * [Vox populi о Нофапе. Результаты опросника о Нофапе в сентябре 2018 года](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Vox-populi-о-Нофапе.-Результаты-опросника-о-Нофапе-в-сентябре-2018-года)
 * [Результаты опросника о Нофапе в ноябре 2018 года. Vox populi v. 2.0](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Результаты-опросника-о-Нофапе-в-ноябре-2018-года.-Vox-populi-v.-2.0)
 * [Vox populi v. 3.0. Результаты опросника о Нофапе в ноябре 2019 года](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Vox-populi-v.-3.0.-Результаты-опросника-о-Нофапе-в-ноябре-2019-года)
 
-**9. Видео о Нофапе**
+### 9. Видео о Нофапе
 
 * [Видео и видеоканалы про Нофап и смежные темы](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Видео-и-видеоканалы-про-Нофап-и-смежные-темы)
 * [Pink cross и рассказ о порноиндустрии от бывшей порноактрисы](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Pink-cross-и-рассказ-о-порноиндустрии-от-бывшей-порноактрисы)
 * [Метод из фильма «Револьвер»](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Метод-из-фильма-«Револьвер»)
 
-**10. Заметки, новости и прочие локально-актуальные по времени материалы**
+### 10. Заметки, новости и прочие локально-актуальные по времени материалы
 
 * [Бот Эли. Первый взгляд. 12.10.2020](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Бот-Эли.-Первый-взгляд.-12.10.2020)
 * [NoFap LLC и Александр Роудс добиваются существенного возмещения ущерба за клевету и извинений от Scram News. 14.09.2020](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/NoFap-LLC-и-Александр-Роудс-добиваются-существенного-возмещения-ущерба-за-клевету-и-извинений-от-Scram-News.-14.09.2020)
@@ -136,7 +136,7 @@
 * [Реакция порно сайта xHamster на NoNutNovember. 09.11.2018](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Реакция-порно-сайта-xHamster-на-NoNutNovember.-09.11.2018)
 * [Всякие ссылки](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Всякие-ссылки)
 
-**11. Переводы**
+### 11. Переводы
 
 * [Перевод отчета пользователя Bfamilyspeaks из сабреддита Semen-Retention](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Отчеты-с-Реддита)
 * [Перевод статьи «Inside NoFap» с сайта Buisness insider](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Перевод-статьи-«Inside-NoFap».-C-чего-все-начиналось)
