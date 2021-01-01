@@ -35,11 +35,12 @@
 ### 2. Отчеты и истории о Нофапе
 
 * [205 отзывов анона о нофапе](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/205-отзывов-анона-о-нофапе)
+* [Отчеты о Нофапе из треда на дваче (135 отчетов, 2020 год)](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Отчеты-о-Нофапе-из-треда-на-дваче-(135-отчетов,-2020-год))
+* [Отчеты о Нофапе из треда на дваче (139 отчетов, 2019 год)](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Отчеты-о-Нофапе-из-треда-на-дваче-(139-отчетов,-2019-год))
+* [Отчеты о Нофапе из треда на дваче (187 отчетов, 2018 год)](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Отчеты-о-Нофапе-из-треда-на-дваче-(187-отчетов,-2018-год))
 * [Истории с Антио (1-30)](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Истории-с-Антио-(1-30))
 * [Истории с Антио (31-60)](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Истории-с-Антио-(31-60))
 * [Истории с Антио (61-85)](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Истории-с-Антио-(61-85))
-* [Отчеты о Нофапе из треда на дваче (187 отчетов, 2018 год)](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Отчеты-о-Нофапе-из-треда-на-дваче-(187-отчетов,-2018-год))
-* [Отчеты о Нофапе из треда на дваче (139 отчетов, 2019 год)](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Отчеты-о-Нофапе-из-треда-на-дваче-(139-отчетов,-2019-год))
 * [Отчеты с Реддита](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Отчеты-с-Реддита)
 * [Англоязычные отчеты о Нофапе (ссылки)](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Англоязычные-отчеты-о-Нофапе-(ссылки))
 * [Отчеты анона под ником Slovenka](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Отчеты-анона-под-ником-Slovenka)
@@ -130,6 +131,7 @@
 
 ### 10. Заметки, новости и прочие локально-актуальные по времени материалы
 
+* [С новым 2021 годом! (31.12.2020)](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/С-новым-2021-годом!-(31.12.2020))
 * [Бот Эли. Первый взгляд. 12.10.2020](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Бот-Эли.-Первый-взгляд.-12.10.2020)
 * [NoFap LLC и Александр Роудс добиваются существенного возмещения ущерба за клевету и извинений от Scram News. 14.09.2020](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/NoFap-LLC-и-Александр-Роудс-добиваются-существенного-возмещения-ущерба-за-клевету-и-извинений-от-Scram-News.-14.09.2020)
 * [С новым 2020 годом! (31.12.2019)](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/С-новым-2020-годом!-(31.12.2019))
