@@ -47,19 +47,22 @@
 
 ### 3. Важные статьи (сначала идут самые важные)
 
-* [F.A.Q.](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/F.A.Q.)
-* [F.A.Q. треда от 2015 года](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/F.A.Q.-треда-от-2015-года)
-* [Альтернативная шапка](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Альтернативная-шапка)
+* [F.A.Q. актуальный](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/F.A.Q.)
+* [F.A.Q. 2017 года](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/FAQ-Нофап-треда-2017-года)
+* [F.A.Q. 2015 года](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/F.A.Q.-треда-от-2015-года)
 * [Информация для начинающих](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Информация-для-начинающих)
 * [Упражнения Кегеля](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Упражнения-Кегеля)
 * [Питание. Тестостерон и эстроген](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Питание.-Тестостерон-и-эстроген)
 * [Последствия онанизма](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Последствия-онанизма)
 * [Материалы о нофапе и мужском здоровье](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Материалы-о-нофапе--и-мужском-здоровье)
+* [Советы по простате от нофап 1,5 года бога](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Советы-по-простате-от-нофап-1,5-года-бога)
 * [Нофап глоссарий](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Нофап-глоссарий)
 * [Перевод статьи «Inside NoFap». C чего все начиналось](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Перевод-статьи-«Inside-NoFap».-C-чего-все-начиналось)
 * [Софт, хард и сервисы полезные при Нофапе](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Софт,-хард-и-сервисы-полезные-при-Нофапе)
 * [Сколько времени нужно для восстановления от порнозависимости](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Сколько-времени-нужно-для-восстановления-от-порнозависимости)
 * [Советы Полторашки для уменьшения количества срывов](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Советы-Полторашки-для-уменьшения-количества-срывов)
+* [Шапка нофап треда 2018 года](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Шапка-нофап-треда-2018-года)
+* [Альтернативная шапка нофап треда](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Альтернативная-шапка)
 
 ### 4. Все прочие статьи (в алфавитном порядке)
 
@@ -92,6 +95,7 @@
 * [Флэтлайн или период эмоционального и сексуального спада в нофапе](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Флэтлайн-или-период-эмоционального-и-сексуального-спада-в-нофапе)
 * [Является ли нофап сектой](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Является-ли-нофап-сектой)
 * [Le livre sans titre. Брошюра про вред мастурбации из 1830 го года](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Le-livre-sans-titre.-Брошюра-про-вред-мастурбации-из-1830-го-года)
+* [My Thoughts On Rebooting. Перевод с форума Your Brain Rebalanced](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Перевод-поста-My-Thoughts-On-Rebooting-с-форума-Your-Brain-Rebalanced)
 * [No Nut November или Недрочябрь. Что это, как это появилось и что представляет из себя на сегодняшний день](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/No-Nut-November-или-Недрочябрь.-Что-это,-как-это-появилось-и-что-представляет-из-себя-на-сегодняшний-день)
 
 ### 5. Женский Нофап
