@@ -6,6 +6,8 @@
 
 Оригинальный пост находится здесь – https://yourbrainrebalanced.com/forum/index.php?threads/my-thoughts-on-rebooting-extremely-long-post.15558/
 
+Перевод версии этого поста от 2015 года (последняя версия оригинального поста была создана в 2017 году) на сайте Порнозависимость.ру – http://pornozavisimost.ru/pamyatka-brosayushhemu/
+
 ***
 
 Зависимость от порно недооценена.
