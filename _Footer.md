@@ -1,4 +1,6 @@
-[|_ Главная страница _|](https://github.com/NoFap-anon/NoFap_russian-manual/wiki)
+***
+
+[|_ Перейти на главную страницу _|](https://github.com/NoFap-anon/NoFap_russian-manual/wiki)
 
 **Футер со всевозможными ссылками**
 
