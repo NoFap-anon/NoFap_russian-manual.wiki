@@ -110,6 +110,7 @@
 * [Научные исследования и Нофап. Средняя форма || Выдержки из разделов «Резюме», «Методы», «Результаты» и «Заключение»](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Научные-исследования-и-Нофап.-Средняя-форма)
 * [Научные исследования и Нофап. Большая форма || Большие выдержки из разделов «Методы» и «Результаты»](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Научные-исследования-и-Нофап.-Большая-форма)
 * [Прочие научные исследования](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Прочие-научные-исследования)
+* [Женская мастурбация и научные исследования](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Женская-мастурбация-и-научные-исследования)
 * [Вероятная связь низкого тестостерона и коронавируса COVID 19](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Вероятная-связь-низкого-тестостерона-и-коронавируса-COVID-19)
 * [Тестостерон и коронавирус Covid 19. Pro et contra](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Тестостерон-и-коронавирус-Covid-19.-Pro-et-contra)
 
