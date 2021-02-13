@@ -110,7 +110,7 @@
 * [Научные исследования и Нофап. Средняя форма || Выдержки из разделов «Резюме», «Методы», «Результаты» и «Заключение»](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Научные-исследования-и-Нофап.-Средняя-форма)
 * [Научные исследования и Нофап. Большая форма || Большие выдержки из разделов «Методы» и «Результаты»](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Научные-исследования-и-Нофап.-Большая-форма)
 * [Прочие научные исследования](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Прочие-научные-исследования)
-* [250+ ссылок на Пабмед про Нофап и смежные темы](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/250--ссылок-на-Пабмед-про-Нофап-и-смежные-темы)
+* [250+ ссылок на Пабмед про Нофап и смежные темы](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/250--ссылок-на-Пабмед-про-Нофап-и-смежные-темы) || [250 links to Pubmed about Nofap and related topics (eng)](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/250--links-to-Pubmed-about-Nofap-and-related-topics)
 * [Пагубные эффекты порнографии. Статья нофапера с Реддита для класса композиции](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Пагубные-эффекты-порнографии.-Статья-нофапера-с-Реддита-для-класса-композиции)
 * [Мастурбационное чувство вины или история трех индусов](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Мастурбационное-чувство-вины-или-история-трех-индусов)
 * [Женская мастурбация и научные исследования](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Женская-мастурбация-и-научные-исследования)
