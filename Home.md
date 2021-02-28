@@ -123,6 +123,7 @@
 ### 7. Книги о Нофапе
 
 * [Полезная литература для общего развития](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Полезная-литература-для-общего-развития)
+* [«Your Brain On Porn» – обзор книги и изложение основных моментов](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/«Your-Brain-On-Porn»-–-обзор-книги-и-изложение-основных-моментов)
 * [Обзор книги «История целибата» Элизабет Эббот](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Обзор-книги-«История-целибата»-Элизабет-Эббот)
 * [Нофап и «Понимание медиа. Внешние расширения человека» Маршалла Маклюэна](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Нофап-и-«Понимание-медиа.-Внешние-расширения-человека»-Маршалла-Маклюэна)
 * [«Онанизм» Самюэля Тиссо. Адаптированная версия](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/«Онанизм»-Самюэля-Тиссо.-Адаптированная-версия)
