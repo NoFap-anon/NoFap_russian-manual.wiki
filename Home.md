@@ -87,7 +87,6 @@
 * [Перевод с сайта BBC.co.uk. Как я год жил без мастурбации](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Перевод-с-сайта-BBC.co.uk.-Как-я-год-жил-без-мастурбации)
 * [Перевод с сайта Russia Today. Нофап не сделает вас нацистом. Почему мейнстримные медиа не могут справиться с антимастурбационными активистами в Интернете](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Перевод-с-сайта-Russia-Today.-Нофап-не-сделает-вас-нацистом.-Почему-мейнстримные-медиа-не-могут-справиться-с-антимастурбационными-активистами-в-Интернете)
 * [Поллюции и Нофап](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Поллюции-и-Нофап)
-* [Порнозвезда рассказывает о своей профессии на реддите](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Порнозвезда-рассказывает-о-своей-профессии-на-реддите)
 * [Почему наша сексуальность пошла по пизде или Как здоровых мужчин сменили бета куколды](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Почему-наша-сексуальность-пошла-по-пизде-или-Как-здоровых-мужчин-сменили-бета-куколды)
 * [Просмотр порно – это опыт, который взращивает, готовит, учит (grooms) тебя быть куколдом. Равно как и мастурбация](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Просмотр-порно-–-это-опыт,-который-взращивает,-готовит,-учит-(grooms)-тебя-быть-куколдом.-Равно-как-и-мастурбация)
 * [Разбор списка из 5 пунктов о «пользе» мастурбации](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Разбор-списка-из-5-пунктов-о-«пользе»-мастурбации)
@@ -143,7 +142,6 @@
 ### 9. Видео о Нофапе
 
 * [Видео и видеоканалы про Нофап и смежные темы](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Видео-и-видеоканалы-про-Нофап-и-смежные-темы)
-* [Pink cross и рассказ о порноиндустрии от бывшей порноактрисы](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Pink-cross-и-рассказ-о-порноиндустрии-от-бывшей-порноактрисы)
 * [Метод из фильма «Револьвер»](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Метод-из-фильма-«Револьвер»)
 
 ### 10. Заметки, новости и прочие локально-актуальные по времени материалы
@@ -157,8 +155,17 @@
 * [Реакция порно сайта xHamster на NoNutNovember. 09.11.2018](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Реакция-порно-сайта-xHamster-на-NoNutNovember.-09.11.2018)
 * [Всякие ссылки](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Всякие-ссылки)
 
-### 11. Переводы
+### 11. Порноиндустрия
 
+* [MindGeek. Скрытный владелец Pornhub и RedTube](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/MindGeek.-Скрытный-владелец-Pornhub-и-RedTube)
+* [Pink cross и рассказ о порноиндустрии от бывшей порноактрисы](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Pink-cross-и-рассказ-о-порноиндустрии-от-бывшей-порноактрисы)
+* [Порнозвезда рассказывает о своей профессии на реддите](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Порнозвезда-рассказывает-о-своей-профессии-на-реддите)
+
+### 12. Переводы
+
+<details>
+  <summary>Перечисление текстов, которые являлись переводами различных статей</summary>
+  
 * [Перевод отчета пользователя Bfamilyspeaks из сабреддита Semen-Retention](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Отчеты-с-Реддита)
 * [Перевод статьи «Inside NoFap» с сайта Buisness insider](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Перевод-статьи-«Inside-NoFap».-C-чего-все-начиналось)
 * [Перевод статьи «27 плюсов от Нофапа» с сайта AntiDopamine.com](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/27-причин-бросить-просмотр-порно-или-27-плюсов-от-Нофапа)
@@ -177,6 +184,9 @@
 * [Перевод статьи «Press Release: NoFap LLC and Alexander Rhodes secure substantial libel damages and apology from Scram News» с сайта brettwilson.co.uk](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/NoFap-LLC-и-Александр-Роудс-добиваются-существенного-возмещения-ущерба-за-клевету-и-извинений-от-Scram-News.-14.09.2020)
 * [Перевод поста «Part 3 - Strengthening Your Aura and Personal Magnetism» пользователя Fusion_Health с сабреддита Semenretention](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Усиление-ауры-и-личного-магнетизма)
 * [Перевод с сайта Russia Today. Нофап не сделает вас нацистом. Почему мейнстримные медиа не могут справиться с антимастурбационными активистами в Интернете](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Перевод-с-сайта-Russia-Today.-Нофап-не-сделает-вас-нацистом.-Почему-мейнстримные-медиа-не-могут-справиться-с-антимастурбационными-активистами-в-Интернете)
+* [Перевод с сайта Financial times. MindGeek. Скрытный владелец Pornhub и RedTube](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/MindGeek.-Скрытный-владелец-Pornhub-и-RedTube)
+
+</details>
 
 ***
 
