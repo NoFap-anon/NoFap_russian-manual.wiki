@@ -83,6 +83,7 @@
 * [Нофап в Древнем Риме](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Нофап-в-Древнем-Риме)
 * [Нофап юмор](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Нофап-юмор)
 * [Онкологические болезни «сексуального стресса»](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Онкологические-болезни-«сексуального-стресса»)
+* [Оптимальная периодичность половых актов или Сколько раз нужно заниматься сексом в неделю/месяц?](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Оптимальная-периодичность-половых-актов-или-Сколько-раз-нужно-заниматься-сексом-в-неделю-месяц)
 * [Паста о том, как получить ощутимый результат от нофапа](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Паста-о-том,-как-получить-ощутимый-результат-от-нофапа)
 * [Перевод с сайта BBC.co.uk. Как я год жил без мастурбации](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Перевод-с-сайта-BBC.co.uk.-Как-я-год-жил-без-мастурбации)
 * [Перевод с сайта Russia Today. Нофап не сделает вас нацистом. Почему мейнстримные медиа не могут справиться с антимастурбационными активистами в Интернете](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Перевод-с-сайта-Russia-Today.-Нофап-не-сделает-вас-нацистом.-Почему-мейнстримные-медиа-не-могут-справиться-с-антимастурбационными-активистами-в-Интернете)
@@ -144,7 +145,13 @@
 * [Видео и видеоканалы про Нофап и смежные темы](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Видео-и-видеоканалы-про-Нофап-и-смежные-темы)
 * [Метод из фильма «Револьвер»](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Метод-из-фильма-«Револьвер»)
 
-### 10. Заметки, новости и прочие локально-актуальные по времени материалы
+### 10. Порноиндустрия
+
+* [MindGeek. Скрытный владелец Pornhub и RedTube](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/MindGeek.-Скрытный-владелец-Pornhub-и-RedTube)
+* [Pink cross и рассказ о порноиндустрии от бывшей порноактрисы](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Pink-cross-и-рассказ-о-порноиндустрии-от-бывшей-порноактрисы)
+* [Порнозвезда рассказывает о своей профессии на реддите](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Порнозвезда-рассказывает-о-своей-профессии-на-реддите)
+
+### 11. Заметки, новости и прочие локально-актуальные по времени материалы
 
 * [Гэри Уилсон против Николь Праус или Пять побед в суде. 18.04.2021](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Гэри-Уилсон-против-Николь-Праус-или-Пять-побед-в-суде.-18.04.2021)
 * [С новым 2021 годом! (31.12.2020)](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/С-новым-2021-годом!-(31.12.2020))
@@ -154,12 +161,6 @@
 * [Большая ложь или клевета сайта «lenta.ru» о Нофап движении. 11.11.2018](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Большая-ложь-или-клевета-сайта-«lenta.ru»-о-Нофап-движении.-11.11.2018)
 * [Реакция порно сайта xHamster на NoNutNovember. 09.11.2018](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Реакция-порно-сайта-xHamster-на-NoNutNovember.-09.11.2018)
 * [Всякие ссылки](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Всякие-ссылки)
-
-### 11. Порноиндустрия
-
-* [MindGeek. Скрытный владелец Pornhub и RedTube](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/MindGeek.-Скрытный-владелец-Pornhub-и-RedTube)
-* [Pink cross и рассказ о порноиндустрии от бывшей порноактрисы](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Pink-cross-и-рассказ-о-порноиндустрии-от-бывшей-порноактрисы)
-* [Порнозвезда рассказывает о своей профессии на реддите](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Порнозвезда-рассказывает-о-своей-профессии-на-реддите)
 
 ### 12. Переводы
 
