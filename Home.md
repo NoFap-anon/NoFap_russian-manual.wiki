@@ -111,6 +111,7 @@
 
 ### 5. Женский Нофап
 
+* [70 постов девушек с Антио](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/70-постов-девушек-с-Антио)
 * [Женский нофап](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Женский-нофап)
 * [Женский взгляд на мужской нофап (перевод трех текстов)](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Женский-взгляд-на-мужской-нофап-(перевод-трех-текстов))
 * [Что заставляет женщин присоединяться к Нофап движению](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Что-заставляет-женщин-присоединяться-к-Нофап-движению)
