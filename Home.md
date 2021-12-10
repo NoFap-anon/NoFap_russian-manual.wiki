@@ -81,6 +81,7 @@
 * [Архив Нофап тредов (первые 300 тредов)](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Архив-Нофап-тредов-(первые-300-тредов))
 * [Волосы, кальцификация и Нофап](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Волосы,-кальцификация-и-Нофап)
 * [Индуизм о фапе](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Индуизм-о-фапе)
+* [КПТ и Нофап или Из хаоса эмоций к структуре мыслей](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/КПТ-и-Нофап-или-Из-хаоса-эмоций-к-структуре-мыслей)
 * [Медитация и Нофап](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Медитация-и-Нофап)
 * [Мем Coomer. Появление и происхождение](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Мем-про-Coomer'а.-Появление-и-происхождение)
 * [Мем Cumbrain. Происхождение и распространение](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Мем-Cumbrain.-Происхождение-и-распространение)
