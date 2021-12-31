@@ -58,6 +58,7 @@
 * [Отчеты о Нофапе из треда на дваче (187 отчетов, 2018 год)](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Отчеты-о-Нофапе-из-треда-на-дваче-(187-отчетов,-2018-год))
 * [Отчеты о Нофапе из треда на дваче (139 отчетов, 2019 год)](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Отчеты-о-Нофапе-из-треда-на-дваче-(139-отчетов,-2019-год))
 * [Отчеты о Нофапе из треда на дваче (135 отчетов, 2020 год)](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Отчеты-о-Нофапе-из-треда-на-дваче-(135-отчетов,-2020-год))
+* [Отчеты о Нофапе из треда на дваче (77 отчетов, 2021 год)](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Отчеты-о-Нофапе-из-треда-на-дваче-(77-отчетов,-2021-год))
 * [Истории с Антио (1-30)](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Истории-с-Антио-(1-30))
 * [Истории с Антио (31-60)](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Истории-с-Антио-(31-60))
 * [Истории с Антио (61-85)](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Истории-с-Антио-(61-85))
