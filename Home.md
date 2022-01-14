@@ -136,6 +136,7 @@
 * [Научные исследования и Нофап. Большая форма || Большие выдержки из разделов «Методы» и «Результаты»](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Научные-исследования-и-Нофап.-Большая-форма)
 * [Прочие научные исследования](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Прочие-научные-исследования)
 * [250+ ссылок на Пабмед про Нофап и смежные темы](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/250--ссылок-на-Пабмед-про-Нофап-и-смежные-темы) || [250 links to Pubmed about Nofap and related topics (eng)](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/250--links-to-Pubmed-about-Nofap-and-related-topics)
+* [Онлайн порнозависимость. Что мы знаем и чего не знаем – систематический обзор](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Онлайн-порнозависимость.-Что-мы-знаем-и-чего-не-знаем-–-систематический-обзор)
 * [Пагубные эффекты порнографии. Статья нофапера с Реддита для класса композиции](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Пагубные-эффекты-порнографии.-Статья-нофапера-с-Реддита-для-класса-композиции)
 * [Тестостерон и его низкий уровень. Общие симптомы, причины и способы повышения](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Тестостерон-и-его-низкий-уровень.-Общие-симптомы,-причины-и-способы-повышения)
 * [Мастурбационное чувство вины или история трех индусов](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Мастурбационное-чувство-вины-или-история-трех-индусов)
