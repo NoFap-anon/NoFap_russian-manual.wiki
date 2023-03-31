@@ -178,6 +178,7 @@
 
 ### 11. Заметки, новости и прочие локально-актуальные по времени материалы
 
+* [Атеист, который предупреждал мир о порнозависимости. Статья о Гэри Уилсоне на сайте Deseret News. 31.03.2023](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Атеист,-который-предупреждал-мир-о-порнозависимости.-Статья-о-Гэри-Уилсоне-на-сайте-Deseret-News)
 * [Остазия всегда воевала с Океанией. 24.02.2022](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Остазия-всегда-воевала-с-Океанией.-24.02.2022)
 * [Online Safety Bill и ограничение доступа детей и подростков из Великобритании к онлайн порнографии. 11.02.2022](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Online-Safety-Bill-и-ограничение-доступа-детей-и-подростков-из-Великобритании-к-онлайн-порнографии.-11.02.2022)
 * [Несколько уточнений по статье о порнозависимости от группы EQUALITY и слова благодарности. 02.10.2021](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Несколько-уточнений-по-статье-о-порнозависимости-от-группы-EQUALITY-и-слова-благодарности)
@@ -196,6 +197,7 @@
 <details>
   <summary>Перечисление текстов, которые являлись переводами различных статей</summary>
   
+* [Перевод статьи «Perspective: The atheist who warned the world about porn addiction» с сайта Deseret News](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Атеист,-который-предупреждал-мир-о-порнозависимости.-Статья-о-Гэри-Уилсоне-на-сайте-Deseret-News)
 * [Перевод отчета пользователя Bfamilyspeaks из сабреддита Semen-Retention](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Отчеты-с-Реддита)
 * [Перевод статьи «Inside NoFap» с сайта Buisness insider](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Перевод-статьи-«Inside-NoFap».-C-чего-все-начиналось)
 * [Перевод статьи «27 плюсов от Нофапа» с сайта AntiDopamine.com](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/27-причин-бросить-просмотр-порно-или-27-плюсов-от-Нофапа)
