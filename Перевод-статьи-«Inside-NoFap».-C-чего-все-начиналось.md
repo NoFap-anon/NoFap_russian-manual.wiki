@@ -95,7 +95,7 @@ _«Я чувствую себя совершенно иначе. Я просто
 ## Ссылки:
 
 1. Оригинал статьи на английском - https://www.businessinsider.com/what-is-nofap-2013-11?r=US&IR=T&IR=T
-2. Текст в Википедии про серию из сериала Seinfeld - https://en.wikipedia.org/wiki/The_Contest
+2. Статья про серию «The Contest» из сериала Seinfeld - https://www.vulture.com/2017/10/seinfeld-the-contest-oral-history-larry-david.html
 3. Про слова-звукоподражатели - https://pikabu.ru/story/zvukopodrazhaniya_v_komiksakh_5744843
 4. Статья про fap на Urbandictionary - https://www.urbandictionary.com/define.php?term=Fap
 5. Ветка на Нофап-сабреддите про увеличение размера пениса как следствие нофапа - https://www.reddit.com/r/NoFap/comments/1r2af8/80_days_spontaneous_erections_bigger_penis_libido/
