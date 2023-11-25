@@ -150,6 +150,7 @@
 ### 7. Книги о Нофапе
 
 * [Полезная литература для общего развития](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Полезная-литература-для-общего-развития)
+* [«Онанизм» Самюэля Тиссо – изложение основных моментов с небольшими комментариями](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/«Онанизм»-Самюэля-Тиссо--–-изложение-основных-моментов-с-небольшими-комментариями)
 * [«Чудо воздержания» – обзор книги](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/«Чудо-воздержания»-–-обзор-книги)
 * [«Your Brain On Porn» – обзор книги и изложение основных моментов](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/«Your-Brain-On-Porn»-–-обзор-книги-и-изложение-основных-моментов)
 * [Обзор книги «История целибата» Элизабет Эббот](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Обзор-книги-«История-целибата»-Элизабет-Эббот)
