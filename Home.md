@@ -155,7 +155,6 @@
 * [«Your Brain On Porn» – обзор книги и изложение основных моментов](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/«Your-Brain-On-Porn»-–-обзор-книги-и-изложение-основных-моментов)
 * [Обзор книги «История целибата» Элизабет Эббот](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Обзор-книги-«История-целибата»-Элизабет-Эббот)
 * [Нофап и «Понимание медиа. Внешние расширения человека» Маршалла Маклюэна](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Нофап-и-«Понимание-медиа.-Внешние-расширения-человека»-Маршалла-Маклюэна)
-* [«Онанизм» Самюэля Тиссо. Адаптированная версия](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/«Онанизм»-Самюэля-Тиссо.-Адаптированная-версия)
 * [Книги о нофапе, мастурбации и онанизме. Что есть на рынке на момент сентября 2018 года](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Книги-о-нофапе,-мастурбации-и-онанизме.-Что-есть-на-рынке-на-момент-сентября-2018-года)
 
 ### 8. Опросники в гугл-форме о Нофапе
@@ -216,6 +215,15 @@
 * [Перевод поста «Part 3 - Strengthening Your Aura and Personal Magnetism» пользователя Fusion_Health с сабреддита Semenretention](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Усиление-ауры-и-личного-магнетизма)
 * [Перевод с сайта Russia Today. Нофап не сделает вас нацистом. Почему мейнстримные медиа не могут справиться с антимастурбационными активистами в Интернете](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Перевод-с-сайта-Russia-Today.-Нофап-не-сделает-вас-нацистом.-Почему-мейнстримные-медиа-не-могут-справиться-с-антимастурбационными-активистами-в-Интернете)
 * [Перевод с сайта Financial times. MindGeek. Скрытный владелец Pornhub и RedTube](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/MindGeek.-Скрытный-владелец-Pornhub-и-RedTube)
+
+</details>
+
+### 13. Архив
+
+<details>
+  <summary>Различные статьи, настолько неактуальные, чтобы их поместить сюда, но не настолько неактуальные, чтобы их удалить</summary>
+  
+* [«Онанизм» Самюэля Тиссо. Адаптированная версия](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/«Онанизм»-Самюэля-Тиссо.-Адаптированная-версия)
 
 </details>
 
