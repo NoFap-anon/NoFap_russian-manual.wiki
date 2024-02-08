@@ -130,7 +130,7 @@
 
 ### 6. Научные исследования и Нофап
 
-* [Научные исследования и Нофап. Малая форма || Только результаты](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Научные-исследования-и-Нофап.-Малая-форма)
+* [Научные исследования и Нофап. Малая форма || Только результаты](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Научные-исследования-и-Нофап.-Малая-форма) || [ENG] [Scientific researches and Nofap. Small form](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Scientific-researches-and-Nofap.-Small-form)
 * [Научные исследования и Нофап. Средняя форма || Выдержки из разделов «Резюме», «Методы», «Результаты» и «Заключение»](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Научные-исследования-и-Нофап.-Средняя-форма)
 * [Научные исследования и Нофап. Большая форма || Большие выдержки из разделов «Методы» и «Результаты»](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Научные-исследования-и-Нофап.-Большая-форма)
 * [Мастурбация, научные данные и взгляд со стороны ислама. Оригинальная статья и ответная критическая статья](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Мастурбация,-научные-данные-и-взгляд-со-стороны-ислама.-Оригинальная-статья-и-ответная-критическая-статья)
@@ -142,7 +142,7 @@
 * [Женская мастурбация и научные исследования](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Женская-мастурбация-и-научные-исследования)
 * [Вероятная связь низкого тестостерона и коронавируса COVID 19](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Вероятная-связь-низкого-тестостерона-и-коронавируса-COVID-19)
 * [Тестостерон и коронавирус Covid 19. Pro et contra](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Тестостерон-и-коронавирус-Covid-19.-Pro-et-contra)
-* [250+ ссылок на Пабмед про Нофап и смежные темы](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/250--ссылок-на-Пабмед-про-Нофап-и-смежные-темы) || [250 links to Pubmed about Nofap and related topics (eng)](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/250--links-to-Pubmed-about-Nofap-and-related-topics)
+* [250+ ссылок на Пабмед про Нофап и смежные темы](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/250--ссылок-на-Пабмед-про-Нофап-и-смежные-темы) || [ENG] [250 links to Pubmed about Nofap and related topics (eng)](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/250--links-to-Pubmed-about-Nofap-and-related-topics)
 * [Прочие научные исследования](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Прочие-научные-исследования)
 
 #### 6.1. Тоже научные исследования и Нофап
