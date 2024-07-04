@@ -101,9 +101,9 @@
 * [Онкологические болезни «сексуального стресса»](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Онкологические-болезни-«сексуального-стресса»)
 * [Оптимальная периодичность половых актов или Сколько раз нужно заниматься сексом в неделю/месяц?](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Оптимальная-периодичность-половых-актов-или-Сколько-раз-нужно-заниматься-сексом-в-неделю-месяц)
 * [Паста о том, как получить ощутимый результат от нофапа](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Паста-о-том,-как-получить-ощутимый-результат-от-нофапа)
-* [Перевод обзора фильма Money Shot The Pornhub Story](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Перевод-обзора-фильма-Money-Shot-The-Pornhub-Story)
 * [Перевод с сайта BBC.co.uk. Как я год жил без мастурбации](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Перевод-с-сайта-BBC.co.uk.-Как-я-год-жил-без-мастурбации)
 * [Перевод с сайта Russia Today. Нофап не сделает вас нацистом. Почему мейнстримные медиа не могут справиться с антимастурбационными активистами в Интернете](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Перевод-с-сайта-Russia-Today.-Нофап-не-сделает-вас-нацистом.-Почему-мейнстримные-медиа-не-могут-справиться-с-антимастурбационными-активистами-в-Интернете)
+* [Перевод статьи Is Porn Harmful с сайта Exodus Cry](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Перевод-статьи-Is-Porn-Harmful-с-сайта-Exodus-Cry)
 * [Поллюции и Нофап](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Поллюции-и-Нофап)
 * [Почему наша сексуальность пошла по пизде или Как здоровых мужчин сменили бета куколды](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Почему-наша-сексуальность-пошла-по-пизде-или-Как-здоровых-мужчин-сменили-бета-куколды)
 * [Просмотр порно – это опыт, который взращивает, готовит, учит (grooms) тебя быть куколдом. Равно как и мастурбация](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Просмотр-порно-–-это-опыт,-который-взращивает,-готовит,-учит-(grooms)-тебя-быть-куколдом.-Равно-как-и-мастурбация)
@@ -175,6 +175,7 @@
 
 ### 10. Порноиндустрия
 
+* [Перевод обзора фильма Money Shot The Pornhub Story](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Перевод-обзора-фильма-Money-Shot-The-Pornhub-Story)
 * [MindGeek. Скрытный владелец Pornhub и RedTube](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/MindGeek.-Скрытный-владелец-Pornhub-и-RedTube)
 * [Pink cross и рассказ о порноиндустрии от бывшей порноактрисы](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Pink-cross-и-рассказ-о-порноиндустрии-от-бывшей-порноактрисы)
 * [Порнозвезда рассказывает о своей профессии на реддите](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Порнозвезда-рассказывает-о-своей-профессии-на-реддите)
@@ -201,6 +202,7 @@
 <details>
   <summary>Перечисление текстов, которые являлись переводами различных статей</summary>
 
+* [Перевод статьи «Is Porn Harmful?» с сайта Exodus Cry](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Перевод-статьи-Is-Porn-Harmful-с-сайта-Exodus-Cry)
 * [Перевод статьи «Honest Review of Netflix’s Money Shot: The Pornhub Story» с сайта Exodus Cry](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Перевод-обзора-фильма-Money-Shot-The-Pornhub-Story)
 * [Перевод статьи «Perspective: The atheist who warned the world about porn addiction» с сайта Deseret News](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Атеист,-который-предупреждал-мир-о-порнозависимости.-Статья-о-Гэри-Уилсоне-на-сайте-Deseret-News)
 * [Перевод отчета пользователя Bfamilyspeaks из сабреддита Semen-Retention](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Отчеты-с-Реддита)
