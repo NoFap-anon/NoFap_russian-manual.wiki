@@ -183,7 +183,7 @@
 ### 11. Заметки, новости и прочие локально-актуальные по времени материалы
 
 * [Поздравления с Новым годом [2021 и далее]](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Поздравления-с-Новым-годом-%5B2021-и-далее%5D)
-* [Испанский порнопаспорт. 09.07.2024](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Испанский-порнопаспорт)
+* [Испанский порнопаспорт. 09.07.2024](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Испанский-порнопаспорт) || [ENG] [Spanish porn passport. 09.07.2024](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Spanish-porn-passport)
 * [Атеист, который предупреждал мир о порнозависимости. Статья о Гэри Уилсоне на сайте Deseret News. 31.03.2023](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Атеист,-который-предупреждал-мир-о-порнозависимости.-Статья-о-Гэри-Уилсоне-на-сайте-Deseret-News)
 * [Остазия всегда воевала с Океанией. 24.02.2022](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Остазия-всегда-воевала-с-Океанией.-24.02.2022)
 * [Online Safety Bill и ограничение доступа детей и подростков из Великобритании к онлайн порнографии. 11.02.2022](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Online-Safety-Bill-и-ограничение-доступа-детей-и-подростков-из-Великобритании-к-онлайн-порнографии.-11.02.2022)
