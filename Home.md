@@ -90,7 +90,6 @@
 * [5 этапов Нофапа или Когда я получу суперсилы](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/5-этапов-Нофапа-или-Когда-я-получу-суперсилы)
 * [Архив Нофап тредов (первые 300 тредов)](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Архив-Нофап-тредов-(первые-300-тредов))
 * [Волосы, кальцификация и Нофап](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Волосы,-кальцификация-и-Нофап)
-* [Индуизм о фапе](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Индуизм-о-фапе)
 * [Как порно влияет на детей и подростков и формирует их представления об отношениях и сексе](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Как-порно-влияет-на-детей-и-подростков-и-формирует-их-представления-об-отношениях-и-сексе)
 * [КПТ и Нофап или Из хаоса эмоций к структуре мыслей](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/КПТ-и-Нофап-или-Из-хаоса-эмоций-к-структуре-мыслей)
 * [Медитация и Нофап](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Медитация-и-Нофап)
@@ -151,7 +150,12 @@
 
 * [Прокрустово ложе современной англоязычной науки или Как Академия фреймирует Нофап](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Прокрустово-ложе-современной-англоязычной-науки-или-Как-Академия-фреймирует-Нофап)
 
-### 7. Книги о Нофапе
+### 7. Религиозный взгляд
+
+* [Отношение к мастурбации и порнографии со стороны Христианства, Ислама, Буддизма и Иудаизма](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Отношение-к-мастурбации-и-порнографии-со-стороны-Христианства,-Ислама,-Буддизма-и-Иудаизма)
+* [Индуизм о фапе](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Индуизм-о-фапе)
+
+### 8. Книги о Нофапе
 
 * [Полезная литература для общего развития](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Полезная-литература-для-общего-развития)
 * [Книга «Наукообразная чушь» или вакцина от сциентизма](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Книга-«Наукообразная-чушь»-или-вакцина-от-сциентизма)
@@ -163,25 +167,25 @@
 * [Нофап и «Понимание медиа. Внешние расширения человека» Маршалла Маклюэна](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Нофап-и-«Понимание-медиа.-Внешние-расширения-человека»-Маршалла-Маклюэна)
 * [Книги о нофапе, мастурбации и онанизме. Что есть на рынке на момент сентября 2018 года](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Книги-о-нофапе,-мастурбации-и-онанизме.-Что-есть-на-рынке-на-момент-сентября-2018-года)
 
-### 8. Опросники в гугл-форме о Нофапе
+### 9. Опросники в гугл-форме о Нофапе
 
 * [Vox populi о Нофапе. Результаты опросника о Нофапе в сентябре 2018 года](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Vox-populi-о-Нофапе.-Результаты-опросника-о-Нофапе-в-сентябре-2018-года)
 * [Результаты опросника о Нофапе в ноябре 2018 года. Vox populi v. 2.0](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Результаты-опросника-о-Нофапе-в-ноябре-2018-года.-Vox-populi-v.-2.0)
 * [Vox populi v. 3.0. Результаты опросника о Нофапе в ноябре 2019 года](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Vox-populi-v.-3.0.-Результаты-опросника-о-Нофапе-в-ноябре-2019-года)
 
-### 9. Видео о Нофапе
+### 10. Видео о Нофапе
 
 * [Видео и видеоканалы про Нофап и смежные темы](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Видео-и-видеоканалы-про-Нофап-и-смежные-темы)
 * [Метод из фильма «Револьвер»](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Метод-из-фильма-«Револьвер»)
 
-### 10. Порноиндустрия
+### 11. Порноиндустрия
 
 * [Перевод обзора фильма Money Shot The Pornhub Story](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Перевод-обзора-фильма-Money-Shot-The-Pornhub-Story)
 * [MindGeek. Скрытный владелец Pornhub и RedTube](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/MindGeek.-Скрытный-владелец-Pornhub-и-RedTube)
 * [Pink cross и рассказ о порноиндустрии от бывшей порноактрисы](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Pink-cross-и-рассказ-о-порноиндустрии-от-бывшей-порноактрисы)
 * [Порнозвезда рассказывает о своей профессии на реддите](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Порнозвезда-рассказывает-о-своей-профессии-на-реддите)
 
-### 11. Заметки, новости и прочие локально-актуальные по времени материалы
+### 12. Заметки, новости и прочие локально-актуальные по времени материалы
 
 * [Поздравления с Новым годом [2021 и далее]](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Поздравления-с-Новым-годом-%5B2021-и-далее%5D)
 * [Испанский порнопаспорт. 09.07.2024](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Испанский-порнопаспорт) || [ENG] [Spanish porn passport. 09.07.2024](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Spanish-porn-passport)
@@ -199,7 +203,7 @@
 * [Реакция порно сайта xHamster на NoNutNovember. 09.11.2018](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Реакция-порно-сайта-xHamster-на-NoNutNovember.-09.11.2018)
 * [Всякие ссылки](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Всякие-ссылки)
 
-### 12. Переводы
+### 13. Переводы
 
 <details>
   <summary>Перечисление текстов, которые являлись переводами различных статей</summary>
@@ -229,7 +233,7 @@
 
 </details>
 
-### 13. Архив
+### 14. Архив
 
 <details>
   <summary>Различные статьи, настолько неактуальные, чтобы их поместить сюда, но не настолько неактуальные, чтобы их удалить</summary>
