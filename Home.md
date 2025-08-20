@@ -192,6 +192,7 @@
 ### 12. Заметки, новости и прочие локально-актуальные по времени материалы
 
 * [Поздравления с Новым годом [2021 и далее]](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Поздравления-с-Новым-годом-%5B2021-и-далее%5D)
+* [Цензура сети в обертке заботы о безопасности. 20.08.2025](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Цензура-сети-в-обертке-заботы-о-безопасности)
 * [Испанский порнопаспорт. 09.07.2024](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Испанский-порнопаспорт) || [ENG] [Spanish porn passport. 09.07.2024](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Spanish-porn-passport)
 * [Атеист, который предупреждал мир о порнозависимости. Статья о Гэри Уилсоне на сайте Deseret News. 31.03.2023](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Атеист,-который-предупреждал-мир-о-порнозависимости.-Статья-о-Гэри-Уилсоне-на-сайте-Deseret-News)
 * [Остазия всегда воевала с Океанией. 24.02.2022](https://github.com/NoFap-anon/NoFap_russian-manual/wiki/Остазия-всегда-воевала-с-Океанией.-24.02.2022)
